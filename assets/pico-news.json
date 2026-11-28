@@ -1,30 +1,62 @@
 {
-  "generatedAt": "2026-11-28T08:02:02.380Z",
+  "generatedAt": "2026-11-28T20:18:20.571Z",
   "sourceMethod": "Scheduled source-linked RSS headline feed. No full article retrieval. Verify the linked article for details.",
   "items": [
     {
+      "title": "Argentina's bid to stop Falklands oil drilling rejected",
+      "url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-11-28T18:01:05.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty."
+    },
+    {
+      "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
+      "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-11-28T16:53:20.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "Air strikes by Myanmar's military government have killed dozens of civilians across the South East Asian nation in recent days."
+    },
+    {
       "title": "Pensions and benefits services still down after 'cyber incident'",
       "url": "https://www.bbc.co.uk/news/articles/cm1wrgqyq4d8o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-11-28T07:55:18.000Z",
+      "publishedAt": "2026-11-28T16:01:09.000Z",
       "category": "Technology",
       "source": "BBC News",
       "summary": "The UK's former chief technology officer says the Department for Work and Pensions may have been hit by hackers, but the government has not confirmed that."
     },
     {
-      "title": "Eight killed in Peruvian military helicopter crash",
-      "url": "https://www.bbc.co.uk/news/articles/cwp9d85mlp88o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-11-28T04:19:16.000Z",
+      "title": "Afghanistan explosion kills 10 students and injures more than 100, official says",
+      "url": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-11-28T14:10:01.000Z",
       "category": "World",
       "source": "BBC News",
-      "summary": "The pilot was the sole survivor of the crash during a rescue mission in a remote area known for drug trafficking."
+      "summary": "A spokesman for Afghanistan's interior ministry says the blast was caused by carelessness at an explosives depot nearby."
     },
     {
-      "title": "Turkish officials 'destroyed' pro-opposition TV channel, owner tells BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cq36gk151xkdo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-11-28T04:13:45.000Z",
+      "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
+      "url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-11-28T11:35:34.000Z",
       "category": "World",
       "source": "BBC News",
-      "summary": "The headquarters of Halk TV were raided last month, the latest in a series of crackdowns on news sources deemed critical of the government."
+      "summary": "The ChatGPT-maker alleges that tech giant Apple stole trade secrets through a former employee."
+    },
+    {
+      "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
+      "url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-11-28T10:34:58.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "The Israeli military says it targeted \"Hamas terrorists\" in the strike which has been condemned by the World Health Organization."
+    },
+    {
+      "title": "Australian wrestler Bronson Reed dies aged 38, WWE says",
+      "url": "https://www.bbc.co.uk/news/articles/cvwy08g70ldko?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-11-28T07:31:14.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "Tributes have flooded in for the 38-year-old Australian who is survived by his pregnant wife, Paige, their daughter."
     },
     {
       "title": "How gamers are using AI and leaked files to clone Grand Theft Auto 6",
@@ -35,14 +67,6 @@
       "summary": "With an official PC version potentially still months away, fans are getting impatient."
     },
     {
-      "title": "'Poison seller' Kenneth Law apologises in court to the families of his victims",
-      "url": "https://www.bbc.co.uk/news/articles/cmx2898wq2qjo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-11-28T00:56:55.000Z",
-      "category": "World",
-      "source": "BBC News",
-      "summary": "The Canadian man, who pleaded guilty to 14 counts of aiding and abetting suicide earlier this year, said he was remorseful for his actions."
-    },
-    {
       "title": "Spanish PM and rivals rally supporters in final pitch for votes",
       "url": "https://www.bbc.co.uk/news/articles/c8wy5p4gdnwvo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-11-27T21:55:53.000Z",
@@ -51,36 +75,12 @@
       "summary": "Prime Minister Pedro Sánchez wants to defy the polls, and his main rivals accuse him of not telling the truth and of \"betrayal\"."
     },
     {
-      "title": "'We couldn't give up that easily': Marching bands scramble to cover costs after Thanksgiving parade rearranged",
-      "url": "https://www.bbc.co.uk/news/articles/ckd71ypy9e8eo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-11-27T20:06:31.000Z",
-      "category": "World",
-      "source": "BBC News",
-      "summary": "Stormy weather in New York City prompted organisers to push back the Macy's parade by two days - leaving some musicians stuck."
-    },
-    {
-      "title": "Zelensky criticises 'strange' Trump-Putin friendship in BBC interview",
-      "url": "https://www.bbc.co.uk/news/articles/c820q9wgrpyyo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-11-27T18:00:40.000Z",
-      "category": "World",
-      "source": "BBC News",
-      "summary": "Ukraine's president voices frustration with US and says it is not pushing Russia hard enough in peace talks to end the war."
-    },
-    {
       "title": "My self-care ritual is a meal at a fancy restaurant - on my own",
       "url": "https://www.bbc.co.uk/news/articles/cw8dv11dp2yeo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-11-27T10:10:36.000Z",
       "category": "Business",
       "source": "BBC News",
       "summary": "Solo-dining is being embraced as a self-care trend and it's reshaping the restaurant industry."
-    },
-    {
-      "title": "Millions of wives in South Asia unprotected from marital rape - study",
-      "url": "https://www.bbc.co.uk/news/articles/cw074p95ye5do?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-11-27T08:13:43.000Z",
-      "category": "World",
-      "source": "BBC News",
-      "summary": "More than 100 countries have outlawed marital rape, but a large part of South Asia has not."
     },
     {
       "title": "From £250 job to £9,000 bill: Inside the rogue trader networks scamming customers at scale",
