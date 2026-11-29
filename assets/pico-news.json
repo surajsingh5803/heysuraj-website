@@ -1,7 +1,47 @@
 {
-  "generatedAt": "2026-11-28T20:18:20.571Z",
+  "generatedAt": "2026-11-29T07:40:59.407Z",
   "sourceMethod": "Scheduled source-linked RSS headline feed. No full article retrieval. Verify the linked article for details.",
   "items": [
+    {
+      "title": "Israeli leadership rivals to hold critical talks to break election deadlock",
+      "url": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-11-29T07:19:21.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "Caretaker Prime Minister Benjamin Netanyahu will meet Gadi Eisenkot, who has a week to form an administration."
+    },
+    {
+      "title": "Google halts 'illegal construction' of Belgian AI data centre",
+      "url": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-11-29T02:28:05.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "The legal row comes as global backlash against data centres grows over environmental concerns."
+    },
+    {
+      "title": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
+      "url": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-11-29T02:17:31.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "But the ruling DPP, a party which Beijing views as separatists, won in other areas considered strongholds for the opposition."
+    },
+    {
+      "title": "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
+      "url": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-11-28T23:14:55.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "It offers thousands of victims of Rodrigo Duterte's anti-drug campaign the accountability denied since the killings began."
+    },
+    {
+      "title": "Macy's Thanksgiving Day Parade returns for 100th year after historic postponement",
+      "url": "https://www.bbc.co.uk/news/articles/cm62pnnv5q4po?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-11-28T19:54:16.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "After being delayed because of the weather, the parade made its way through New York City with giant balloons, marching bands and celebrity performers."
+    },
     {
       "title": "Argentina's bid to stop Falklands oil drilling rejected",
       "url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
@@ -27,36 +67,12 @@
       "summary": "The UK's former chief technology officer says the Department for Work and Pensions may have been hit by hackers, but the government has not confirmed that."
     },
     {
-      "title": "Afghanistan explosion kills 10 students and injures more than 100, official says",
-      "url": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-11-28T14:10:01.000Z",
-      "category": "World",
-      "source": "BBC News",
-      "summary": "A spokesman for Afghanistan's interior ministry says the blast was caused by carelessness at an explosives depot nearby."
-    },
-    {
       "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
       "url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-11-28T11:35:34.000Z",
-      "category": "World",
+      "category": "Technology",
       "source": "BBC News",
       "summary": "The ChatGPT-maker alleges that tech giant Apple stole trade secrets through a former employee."
-    },
-    {
-      "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
-      "url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-11-28T10:34:58.000Z",
-      "category": "World",
-      "source": "BBC News",
-      "summary": "The Israeli military says it targeted \"Hamas terrorists\" in the strike which has been condemned by the World Health Organization."
-    },
-    {
-      "title": "Australian wrestler Bronson Reed dies aged 38, WWE says",
-      "url": "https://www.bbc.co.uk/news/articles/cvwy08g70ldko?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-11-28T07:31:14.000Z",
-      "category": "World",
-      "source": "BBC News",
-      "summary": "Tributes have flooded in for the 38-year-old Australian who is survived by his pregnant wife, Paige, their daughter."
     },
     {
       "title": "How gamers are using AI and leaked files to clone Grand Theft Auto 6",
@@ -65,14 +81,6 @@
       "category": "Technology",
       "source": "BBC News",
       "summary": "With an official PC version potentially still months away, fans are getting impatient."
-    },
-    {
-      "title": "Spanish PM and rivals rally supporters in final pitch for votes",
-      "url": "https://www.bbc.co.uk/news/articles/c8wy5p4gdnwvo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-11-27T21:55:53.000Z",
-      "category": "World",
-      "source": "BBC News",
-      "summary": "Prime Minister Pedro Sánchez wants to defy the polls, and his main rivals accuse him of not telling the truth and of \"betrayal\"."
     },
     {
       "title": "My self-care ritual is a meal at a fancy restaurant - on my own",
@@ -137,14 +145,6 @@
       "category": "Technology",
       "source": "BBC News",
       "summary": "The Starmind constellation aims to be the most cost and energy-efficient way to meet the growing demand for AI computing power."
-    },
-    {
-      "title": "Huawei found guilty of stealing US trade secrets but acquitted of racketeering",
-      "url": "https://www.bbc.co.uk/news/articles/cmy49ngydqzpo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-11-25T10:52:09.000Z",
-      "category": "Technology",
-      "source": "BBC News",
-      "summary": "The verdict follows a months-long trial in New York."
     }
   ]
 }
