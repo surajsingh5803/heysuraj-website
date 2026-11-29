@@ -1,22 +1,46 @@
 {
-  "generatedAt": "2026-11-29T07:40:59.407Z",
+  "generatedAt": "2026-11-29T20:41:17.060Z",
   "sourceMethod": "Scheduled source-linked RSS headline feed. No full article retrieval. Verify the linked article for details.",
   "items": [
     {
-      "title": "Israeli leadership rivals to hold critical talks to break election deadlock",
-      "url": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-11-29T07:19:21.000Z",
+      "title": "About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say",
+      "url": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-11-29T17:36:28.000Z",
       "category": "World",
       "source": "BBC News",
-      "summary": "Caretaker Prime Minister Benjamin Netanyahu will meet Gadi Eisenkot, who has a week to form an administration."
+      "summary": "The large influx of migrants over the weekend has been the most difficult of the year, Greece's migration minister says."
     },
     {
-      "title": "Google halts 'illegal construction' of Belgian AI data centre",
-      "url": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-11-29T02:28:05.000Z",
+      "title": "Israeli leadership rivals discuss differences but no more talks planned, reports say",
+      "url": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-11-29T14:47:03.000Z",
       "category": "World",
       "source": "BBC News",
-      "summary": "The legal row comes as global backlash against data centres grows over environmental concerns."
+      "summary": "Caretaker PM Benjamin Netanyahu and opposition leader Gadi Eisenkot had sought to bridge the \"substantial differences\" between them."
+    },
+    {
+      "title": "Switzerland votes to ease strict arms export rules",
+      "url": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-11-29T14:09:46.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "The move will allow arms sales to 36 Western countries even if they are at war, but opponents warn it threatens the country's neutrality."
+    },
+    {
+      "title": "The Beach Boys co-founder Mike Love dies aged 85",
+      "url": "https://www.bbc.co.uk/news/articles/cw0k6n23453jo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-11-29T10:50:34.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "He was known for the American band's hits including California Girls, Good Vibrations and I Get Around."
+    },
+    {
+      "title": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
+      "url": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-11-29T08:54:20.000Z",
+      "category": "Business",
+      "source": "BBC News",
+      "summary": "The International Energy Agency's Dr Fatih Birol say it is \"impossible\" to imagine the energy system will return to how it was pre-war."
     },
     {
       "title": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
@@ -27,36 +51,20 @@
       "summary": "But the ruling DPP, a party which Beijing views as separatists, won in other areas considered strongholds for the opposition."
     },
     {
+      "title": "Los Angeles hit by magnitude 5.0 earthquake and multiple aftershocks",
+      "url": "https://www.bbc.co.uk/news/articles/cr8684v6p73wo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-11-29T02:00:28.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "Windows at Los Angeles International Airport (LAX) were shattered, while some stores and residents have reported damage."
+    },
+    {
       "title": "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
       "url": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-11-28T23:14:55.000Z",
       "category": "World",
       "source": "BBC News",
       "summary": "It offers thousands of victims of Rodrigo Duterte's anti-drug campaign the accountability denied since the killings began."
-    },
-    {
-      "title": "Macy's Thanksgiving Day Parade returns for 100th year after historic postponement",
-      "url": "https://www.bbc.co.uk/news/articles/cm62pnnv5q4po?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-11-28T19:54:16.000Z",
-      "category": "World",
-      "source": "BBC News",
-      "summary": "After being delayed because of the weather, the parade made its way through New York City with giant balloons, marching bands and celebrity performers."
-    },
-    {
-      "title": "Argentina's bid to stop Falklands oil drilling rejected",
-      "url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-11-28T18:01:05.000Z",
-      "category": "World",
-      "source": "BBC News",
-      "summary": "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty."
-    },
-    {
-      "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
-      "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-11-28T16:53:20.000Z",
-      "category": "World",
-      "source": "BBC News",
-      "summary": "Air strikes by Myanmar's military government have killed dozens of civilians across the South East Asian nation in recent days."
     },
     {
       "title": "Pensions and benefits services still down after 'cyber incident'",
@@ -83,12 +91,20 @@
       "summary": "With an official PC version potentially still months away, fans are getting impatient."
     },
     {
-      "title": "My self-care ritual is a meal at a fancy restaurant - on my own",
-      "url": "https://www.bbc.co.uk/news/articles/cw8dv11dp2yeo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-11-27T10:10:36.000Z",
+      "title": "'I don't know what I'd do without it': Why shoppers and staff fear losing Poundland",
+      "url": "https://www.bbc.co.uk/news/articles/c65y1l9j7j9ko?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-11-28T01:12:28.000Z",
       "category": "Business",
       "source": "BBC News",
-      "summary": "Solo-dining is being embraced as a self-care trend and it's reshaping the restaurant industry."
+      "summary": "With baskets loaded full of bargains, fans of the much-loved chain tell the BBC the high street doesn't need more empty shops."
+    },
+    {
+      "title": "Tech Now",
+      "url": "https://www.bbc.co.uk/iplayer/episode/m00353dd?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-11-28T01:00:00.000Z",
+      "category": "Technology",
+      "source": "BBC News",
+      "summary": "Ammie Sekhon looks at robotics that could one day help spacecraft act independently."
     },
     {
       "title": "From £250 job to £9,000 bill: Inside the rogue trader networks scamming customers at scale",
@@ -129,22 +145,6 @@
       "category": "Business",
       "source": "BBC News",
       "summary": "Other countries have rerouted trade in response to his first tariff salvo, now they are looking beyond Trump's tenure."
-    },
-    {
-      "title": "Simon Jack: Is Poundland's US owner to blame for its collapse?",
-      "url": "https://www.bbc.co.uk/news/articles/c62klzxvyzyqo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-11-26T13:40:46.000Z",
-      "category": "Business",
-      "source": "BBC News",
-      "summary": "Poundland's management and MPs blame the retailer's owners, Gordon Brothers, but the US firm says without them the chain would have collapsed last year."
-    },
-    {
-      "title": "Musk's plan to send a million SpaceX data satellites into space approved",
-      "url": "https://www.bbc.co.uk/news/articles/cwp836l8n1jgo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-11-26T09:27:44.000Z",
-      "category": "Technology",
-      "source": "BBC News",
-      "summary": "The Starmind constellation aims to be the most cost and energy-efficient way to meet the growing demand for AI computing power."
     }
   ]
 }
