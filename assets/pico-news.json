@@ -1,7 +1,95 @@
 {
-  "generatedAt": "2026-11-29T20:41:17.060Z",
+  "generatedAt": "2026-11-30T08:41:13.341Z",
   "sourceMethod": "Scheduled source-linked RSS headline feed. No full article retrieval. Verify the linked article for details.",
   "items": [
+    {
+      "title": "Brazil legend Neymar passes 500 career goals",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ckge35g3945yo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-11-30T08:07:46.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "Neymar says \"500 goals for a winger or a midfielder is no easy feat\" after scoring twice in a 3-2 win for Santos."
+    },
+    {
+      "title": "Chancellor to advise households to fix energy prices ahead of January increase",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-11-30T07:22:31.000Z",
+      "category": "Business",
+      "source": "BBC News",
+      "summary": "John Healey's rare intervention comes ahead of a substantial increase in the price cap in January."
+    },
+    {
+      "title": "Kim Jong Un to visit China, says state media",
+      "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-11-30T06:37:43.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "This trip would mark Kim's second meeting with Xi this year, following Xi's visit to Pyongyang in June."
+    },
+    {
+      "title": "Chile arrests 14 French athletes for allegedly desecrating archaeological site",
+      "url": "https://www.bbc.co.uk/news/articles/cwe9kdjzex99o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-11-30T06:29:34.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "The Atacama Giant, which lies in a protected area of the Atacama Desert, is thought to be between 600 and 1,000 years old."
+    },
+    {
+      "title": "'My blood was boiling' - AI photos of broken items used in refund claims against small businesses",
+      "url": "https://www.bbc.co.uk/news/articles/cm9d75xx5x33o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-11-30T06:07:45.000Z",
+      "category": "Business",
+      "source": "BBC News",
+      "summary": "It can be difficult for businesses to call out suspected use of AI in refund claims, experts say."
+    },
+    {
+      "title": "Spain's far right eyeing role in power for first time in 51 years",
+      "url": "https://www.bbc.co.uk/news/videos/c65y190jx9gqo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-11-30T06:03:19.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "Spain's People's Party and the far-right Vox party are on track to hold a majority of seats if they agree to a coalition."
+    },
+    {
+      "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
+      "url": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-11-30T06:02:15.000Z",
+      "category": "Business",
+      "source": "BBC News",
+      "summary": "The reinstated boss of the AI chipmaking company will be grilled by US lawmakers behind closed doors."
+    },
+    {
+      "title": "Graduates from poor backgrounds earn £6,000 a year less over their careers, think tank says",
+      "url": "https://www.bbc.co.uk/news/articles/crgqx4dl0xqvo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-11-30T00:02:13.000Z",
+      "category": "Business",
+      "source": "BBC News",
+      "summary": "Less privileged graduates face a 13% pay penalty ten years after leaving university, the Resolution Foundation has found."
+    },
+    {
+      "title": "What's a tax code? And why you should check yours",
+      "url": "https://www.bbc.co.uk/news/articles/cjy5xpn0n9pko?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-11-30T00:01:31.000Z",
+      "category": "Business",
+      "source": "BBC News",
+      "summary": "Millions of people will receive their tax code digitally rather than through the post from February."
+    },
+    {
+      "title": "Musetti leads Italy to fourth straight Davis Cup",
+      "url": "https://www.bbc.co.uk/sport/tennis/articles/c6174941dke1o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-11-29T23:53:23.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "Italy extend their extraordinary recent Davis Cup dominance by beating Carlos Alcaraz's Spain in a deciding doubles match to win a fourth successive title."
+    },
+    {
+      "title": "Harry Styles fan injured after falling from balcony at concert",
+      "url": "https://www.bbc.co.uk/news/articles/c6174pld80rko?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-11-29T21:00:57.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "Audience members watched on in horror as the woman lost her balance while posing for a photo after the show in Melbourne."
+    },
     {
       "title": "About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say",
       "url": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss",
@@ -11,60 +99,12 @@
       "summary": "The large influx of migrants over the weekend has been the most difficult of the year, Greece's migration minister says."
     },
     {
-      "title": "Israeli leadership rivals discuss differences but no more talks planned, reports say",
-      "url": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-11-29T14:47:03.000Z",
-      "category": "World",
-      "source": "BBC News",
-      "summary": "Caretaker PM Benjamin Netanyahu and opposition leader Gadi Eisenkot had sought to bridge the \"substantial differences\" between them."
-    },
-    {
-      "title": "Switzerland votes to ease strict arms export rules",
-      "url": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-11-29T14:09:46.000Z",
-      "category": "World",
-      "source": "BBC News",
-      "summary": "The move will allow arms sales to 36 Western countries even if they are at war, but opponents warn it threatens the country's neutrality."
-    },
-    {
-      "title": "The Beach Boys co-founder Mike Love dies aged 85",
-      "url": "https://www.bbc.co.uk/news/articles/cw0k6n23453jo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-11-29T10:50:34.000Z",
-      "category": "World",
-      "source": "BBC News",
-      "summary": "He was known for the American band's hits including California Girls, Good Vibrations and I Get Around."
-    },
-    {
       "title": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
       "url": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-11-29T08:54:20.000Z",
       "category": "Business",
       "source": "BBC News",
       "summary": "The International Energy Agency's Dr Fatih Birol say it is \"impossible\" to imagine the energy system will return to how it was pre-war."
-    },
-    {
-      "title": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
-      "url": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-11-29T02:17:31.000Z",
-      "category": "World",
-      "source": "BBC News",
-      "summary": "But the ruling DPP, a party which Beijing views as separatists, won in other areas considered strongholds for the opposition."
-    },
-    {
-      "title": "Los Angeles hit by magnitude 5.0 earthquake and multiple aftershocks",
-      "url": "https://www.bbc.co.uk/news/articles/cr8684v6p73wo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-11-29T02:00:28.000Z",
-      "category": "World",
-      "source": "BBC News",
-      "summary": "Windows at Los Angeles International Airport (LAX) were shattered, while some stores and residents have reported damage."
-    },
-    {
-      "title": "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
-      "url": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-11-28T23:14:55.000Z",
-      "category": "World",
-      "source": "BBC News",
-      "summary": "It offers thousands of victims of Rodrigo Duterte's anti-drug campaign the accountability denied since the killings began."
     },
     {
       "title": "Pensions and benefits services still down after 'cyber incident'",
@@ -91,30 +131,6 @@
       "summary": "With an official PC version potentially still months away, fans are getting impatient."
     },
     {
-      "title": "'I don't know what I'd do without it': Why shoppers and staff fear losing Poundland",
-      "url": "https://www.bbc.co.uk/news/articles/c65y1l9j7j9ko?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-11-28T01:12:28.000Z",
-      "category": "Business",
-      "source": "BBC News",
-      "summary": "With baskets loaded full of bargains, fans of the much-loved chain tell the BBC the high street doesn't need more empty shops."
-    },
-    {
-      "title": "Tech Now",
-      "url": "https://www.bbc.co.uk/iplayer/episode/m00353dd?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-11-28T01:00:00.000Z",
-      "category": "Technology",
-      "source": "BBC News",
-      "summary": "Ammie Sekhon looks at robotics that could one day help spacecraft act independently."
-    },
-    {
-      "title": "From £250 job to £9,000 bill: Inside the rogue trader networks scamming customers at scale",
-      "url": "https://www.bbc.co.uk/news/articles/c65yme31k7m2o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-11-27T00:58:49.000Z",
-      "category": "Business",
-      "source": "BBC News",
-      "summary": "Networks of plumbers and electricians are scamming people on a large scale, the BBC reveals."
-    },
-    {
       "title": "Why is there a shortage of 'wizard' elevator mechanics?",
       "url": "https://www.bbc.co.uk/news/articles/c52e8k19y94mo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-11-27T00:02:19.000Z",
@@ -123,28 +139,12 @@
       "summary": "The pay is good and there's lots of work, so what's behind the shortage of elevator mechanics?"
     },
     {
-      "title": "UK to pay 'participation' fee to deliver EU deals",
-      "url": "https://www.bbc.co.uk/news/articles/ck2057x387ego?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-11-26T23:17:12.000Z",
-      "category": "Business",
-      "source": "BBC News",
-      "summary": "Details of the contribution towards EU running costs have been revealed in new legal documents."
-    },
-    {
       "title": "Asia made a big AI bet on Nvidia. What happens now?",
       "url": "https://www.bbc.co.uk/news/articles/cqevr4lnd1nxo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-11-26T23:08:12.000Z",
-      "category": "Business",
+      "category": "Technology",
       "source": "BBC News",
       "summary": "Asian stocks have been on a rollercoaster ride after Jensen Huang's shock return as Nvidia CEO."
-    },
-    {
-      "title": "Faisal Islam: Why Trump's new tariffs are less of a threat",
-      "url": "https://www.bbc.co.uk/news/articles/c6r7g4e3yep1o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-11-26T19:55:58.000Z",
-      "category": "Business",
-      "source": "BBC News",
-      "summary": "Other countries have rerouted trade in response to his first tariff salvo, now they are looking beyond Trump's tenure."
     }
   ]
 }
