@@ -1,14 +1,94 @@
 {
-  "generatedAt": "2026-12-04T20:58:41.428Z",
+  "generatedAt": "2026-12-05T08:01:21.025Z",
   "sourceMethod": "Scheduled source-linked RSS headline feed. No full article retrieval. Verify the linked article for details.",
   "items": [
     {
+      "title": "Meet the face behind a viral AI chatbot",
+      "url": "https://www.bbc.co.uk/news/videos/cm7427nlk0yko?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-05T07:48:33.000Z",
+      "category": "Technology",
+      "source": "BBC News",
+      "summary": "An AI chatbot modelled on a real person has gone viral - with some clips of its interactions being viewed more than 70 million times."
+    },
+    {
+      "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
+      "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-05T06:57:02.000Z",
+      "category": "Technology",
+      "source": "BBC News",
+      "summary": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\"."
+    },
+    {
+      "title": "Highway tunnel fire in China kills 26, state media reports",
+      "url": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-05T06:05:38.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "A lorry caught fire inside a highway tunnel in a southern province of China, according to state media."
+    },
+    {
+      "title": "US Ambassador to UN Mike Waltz named as new White House press secretary",
+      "url": "https://www.bbc.co.uk/news/articles/c6894k714nelo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-05T05:25:10.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "Waltz previously served as National Security Advisor but left the role after he mistakenly added a journalist to a sensitive Signal chat."
+    },
+    {
+      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+      "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-05T03:57:42.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\"."
+    },
+    {
       "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
       "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-04T20:13:49.000Z",
+      "publishedAt": "2026-12-05T03:48:08.000Z",
       "category": "World",
       "source": "BBC News",
       "summary": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family."
+    },
+    {
+      "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
+      "url": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-05T03:44:06.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "Newly released transcripts show that the Nvidia boss said \"I don't recall\" 138 times and \"I do not know\" 122 times during nearly 12 hours of testimony."
+    },
+    {
+      "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-05T02:34:15.000Z",
+      "category": "Business",
+      "source": "BBC News",
+      "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected."
+    },
+    {
+      "title": "The biggest revelations of Jensen Huang's week in Washington",
+      "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-05T02:08:26.000Z",
+      "category": "Technology",
+      "source": "BBC News",
+      "summary": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings."
+    },
+    {
+      "title": "'It's unfair': South Africans voted for change and some are not happy the ANC is back",
+      "url": "https://www.bbc.co.uk/news/articles/c893rn6153qdo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-05T01:42:21.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "Despite getting the most votes in the economic heartland of Gauteng, the DA has been locked out of power by the ANC."
+    },
+    {
+      "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+      "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-04T21:14:42.000Z",
+      "category": "Business",
+      "source": "BBC News",
+      "summary": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets."
     },
     {
       "title": "State pension and child maintenance sites back online after cyber-attack",
@@ -27,22 +107,6 @@
       "summary": "The murder of Abby Choi is one of the most notorious murder cases to ever shake Hong Kong."
     },
     {
-      "title": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
-      "url": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-04T18:34:47.000Z",
-      "category": "World",
-      "source": "BBC News",
-      "summary": "The two governments condemn Moscow's claims of a leaked call between their leaders and the summoning of their ambassadors."
-    },
-    {
-      "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
-      "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-04T18:33:59.000Z",
-      "category": "World",
-      "source": "BBC News",
-      "summary": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets."
-    },
-    {
       "title": "Tech giants agree to 10 rules for AI development after meeting with the King",
       "url": "https://www.bbc.co.uk/news/articles/cq4gnw481y3mo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-04T18:26:00.000Z",
@@ -51,36 +115,12 @@
       "summary": "The Dumfries House Principles focus on responsibility and human-centred AI after meeting with tech leaders."
     },
     {
-      "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-04T18:24:10.000Z",
-      "category": "World",
-      "source": "BBC News",
-      "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected."
-    },
-    {
-      "title": "Five killed in explosion at Russian nuclear centre, officials say",
-      "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-04T18:19:52.000Z",
-      "category": "World",
-      "source": "BBC News",
-      "summary": "Emergency officials say there is \"no threat\" after the incident at the nuclear weapons development and research facility."
-    },
-    {
       "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
       "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-04T14:59:42.000Z",
       "category": "Business",
       "source": "BBC News",
       "summary": "Economists had expected the economy to add 90,000 in the month."
-    },
-    {
-      "title": "Botswana Star diamond set for world tour before it is cut up and auctioned",
-      "url": "https://www.bbc.co.uk/news/articles/c6j4rlg0ln0jo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-04T14:55:25.000Z",
-      "category": "World",
-      "source": "BBC News",
-      "summary": "The 1,098-carat diamond was formed more than 100 miles beneath the Earth's surface and is one of the world's largest."
     },
     {
       "title": "Wall Street to launch all-night share trading",
@@ -105,38 +145,6 @@
       "category": "Business",
       "source": "BBC News",
       "summary": "The research organisation says higher energy costs and weather volatility could undermine growth next year."
-    },
-    {
-      "title": "Game companies told to do more to protect children from loot boxes",
-      "url": "https://www.bbc.co.uk/news/articles/cq98xjre6jeno?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-04T10:31:29.000Z",
-      "category": "Technology",
-      "source": "BBC News",
-      "summary": "The government says agreements with game companies are not working, but stops short of legislation."
-    },
-    {
-      "title": "Bitcoin hits two-year low over AI encryption fears",
-      "url": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-04T10:09:32.000Z",
-      "category": "Technology",
-      "source": "BBC News",
-      "summary": "Some of the world's biggest tech firms have urged organisations to update their encryption systems."
-    },
-    {
-      "title": "Why people see totally different social media comments",
-      "url": "https://www.bbc.co.uk/news/articles/cwn70dlxn31vo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-04T00:14:54.000Z",
-      "category": "Business",
-      "source": "BBC News",
-      "summary": "Why do Facebook and Instagram show different comments to different people and does it matter?"
-    },
-    {
-      "title": "The biggest revelations of Jensen Huang's week in Washington",
-      "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-03T22:51:27.000Z",
-      "category": "Business",
-      "source": "BBC News",
-      "summary": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings."
     }
   ]
 }
