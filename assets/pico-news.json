@@ -1,30 +1,102 @@
 {
-  "generatedAt": "2026-12-06T07:47:25.946Z",
+  "generatedAt": "2026-12-06T20:42:18.863Z",
   "sourceMethod": "Scheduled source-linked RSS headline feed. No full article retrieval. Verify the linked article for details.",
   "items": [
     {
-      "title": "Israel says it targeted Hamas military chief in overnight Gaza strike",
+      "title": "Gambian president wins third term in tight election",
+      "url": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-06T18:53:33.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "Adama Barrow narrowly beats his main rival and former vice-president Ousainu Darboe, results show."
+    },
+    {
+      "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
+      "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-06T18:02:44.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "The incoming Senate majority leader, who first won office in 1974, says that \"this is where I pass the baton\"."
+    },
+    {
+      "title": "French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival",
+      "url": "https://www.bbc.co.uk/news/articles/c83vge4n64qyo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-06T17:18:09.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "French hard-right leader Marine Le Pen is a one-time ally of the Italian president, who introduced her at the annual political event."
+    },
+    {
+      "title": "Iran says women can ride motorcycles - but only if they wear a hijab",
+      "url": "https://www.bbc.co.uk/news/articles/cm9d74128nzpo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-06T16:45:42.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "Tehran has launched a programme allowing women to receive a motorcycle licence - with conditions from police."
+    },
+    {
+      "title": "New Yorkers march to honour immigrant chef killed in subway attack",
+      "url": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-06T16:45:33.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "Liang Jie Cai, a 42-year-old chef and Chinese immigrant, was riding the train home from work in November when three teenagers attacked him."
+    },
+    {
+      "title": "Business secretary warns against laws to slow AI development",
+      "url": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-06T14:43:37.000Z",
+      "category": "Business",
+      "source": "BBC News",
+      "summary": "Jonathan Reynolds says blocking progress in the sector would see the UK lose access to new models."
+    },
+    {
+      "title": "Burnham's meetings with Man City to be published 'shortly', minister says",
+      "url": "https://www.bbc.co.uk/news/articles/ckq6eq6l16zyo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-06T12:58:27.000Z",
+      "category": "Business",
+      "source": "BBC News",
+      "summary": "Burnham has faced pressure over his meetings with the club, since it was charged with Premier League rule breaches."
+    },
+    {
+      "title": "Hamas military chief killed in overnight Gaza strike",
       "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-06T07:26:23.000Z",
+      "publishedAt": "2026-12-06T12:17:02.000Z",
       "category": "World",
       "source": "BBC News",
-      "summary": "It is not clear if Nafiz Sabih, the fifth head of Hamas's military wing since the start of the Gaza war, was killed in the strike."
+      "summary": "The IDF says Nafez Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\"."
     },
     {
-      "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
-      "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-06T03:21:21.000Z",
-      "category": "World",
+      "title": "Two British men freed after 18 years in Dubai prison",
+      "url": "https://www.bbc.co.uk/news/articles/c6x208vg39yvo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-06T11:04:08.000Z",
+      "category": "Business",
       "source": "BBC News",
-      "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan."
+      "summary": "Ryan Cornelius and Charles Ridley completed their 10-year prison sentences in 2018, but UAE authorities extended their detention."
     },
     {
-      "title": "Surfer dies in shark attack in eastern Australia",
-      "url": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-06T03:04:45.000Z",
+      "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
+      "url": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-06T10:51:18.000Z",
       "category": "World",
       "source": "BBC News",
-      "summary": "Police said the remains of a man in his 20s were found during a search and rescue mission at Handkerchief beach in New South Wales."
+      "summary": "Thousands gathered in Sydney to commemorate a year since a deadly mass shooting at a Hanukkah celebration."
+    },
+    {
+      "title": "Hits, misses and hidden gems - the games that made 2026",
+      "url": "https://www.bbc.co.uk/news/articles/cwm25d75l8gro?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-06T10:17:43.000Z",
+      "category": "Technology",
+      "source": "BBC News",
+      "summary": "These are the games that caught our attention, and what they told us about the wider video game industry."
+    },
+    {
+      "title": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
+      "url": "https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-06T01:04:36.000Z",
+      "category": "Business",
+      "source": "BBC News",
+      "summary": "Big Tech allied itself with Trump's Republicans. Soon, the Democrats will control Congress - and executives are rethinking"
     },
     {
       "title": "Do you need a back-up bank account? Why millions of people already have one",
@@ -35,22 +107,6 @@
       "summary": "From putting money aside to making budgeting easier, there are plenty of reasons why people have more than one account."
     },
     {
-      "title": "Hits, misses and hidden gems - the games that made 2026",
-      "url": "https://www.bbc.co.uk/news/articles/cwm25d75l8gro?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-06T00:37:46.000Z",
-      "category": "Technology",
-      "source": "BBC News",
-      "summary": "These are the games that caught our attention, and what they told us about the wider video game industry."
-    },
-    {
-      "title": "US military executes Fort Hood attacker by firing squad",
-      "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-05T21:48:29.000Z",
-      "category": "World",
-      "source": "BBC News",
-      "summary": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle."
-    },
-    {
       "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
       "url": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-05T20:56:26.000Z",
@@ -59,36 +115,12 @@
       "summary": "The two firms say they identified weaknesses in security systems and disclosed this to the National Security Agency."
     },
     {
-      "title": "Luigi Mangione's lawyers ask for 25-year maximum prison sentence",
-      "url": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-05T20:46:13.000Z",
-      "category": "World",
-      "source": "BBC News",
-      "summary": "Luigi Mangione, 28, pleaded guilty in August to federal charges for the 2024 murder of UnitedHealthcare CEO Brian Thompson."
-    },
-    {
-      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-      "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-05T19:04:15.000Z",
-      "category": "World",
-      "source": "BBC News",
-      "summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\"."
-    },
-    {
       "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
       "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-05T10:59:40.000Z",
       "category": "Technology",
       "source": "BBC News",
       "summary": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\"."
-    },
-    {
-      "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
-      "url": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-05T10:04:08.000Z",
-      "category": "World",
-      "source": "BBC News",
-      "summary": "Waltz is set to take over in January, after the role was left vacant following Katie Zacharia's five-day tenure in October."
     },
     {
       "title": "Anthropic investor warns of 'human extinction' threat from AI",
@@ -107,44 +139,12 @@
       "summary": "An AI chatbot modelled on a real person has gone viral - with some clips of its interactions being viewed more than 70 million times."
     },
     {
-      "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
-      "url": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-05T03:44:06.000Z",
-      "category": "Business",
-      "source": "BBC News",
-      "summary": "Newly released transcripts show that the Nvidia boss said \"I don't recall\" 138 times and \"I do not know\" 122 times during nearly 12 hours of testimony."
-    },
-    {
       "title": "The biggest revelations of Jensen Huang's week in Washington",
       "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-05T02:08:26.000Z",
       "category": "Technology",
       "source": "BBC News",
       "summary": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings."
-    },
-    {
-      "title": "Warren Buffett made billions - here's what you can learn from his approach to money",
-      "url": "https://www.bbc.co.uk/news/articles/ck879lwz3xl9o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-05T01:32:28.000Z",
-      "category": "Business",
-      "source": "BBC News",
-      "summary": "Experts say there are things ordinary people can learn from Buffett's approach to money - even if you're not a professional investor."
-    },
-    {
-      "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
-      "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-04T21:14:42.000Z",
-      "category": "Business",
-      "source": "BBC News",
-      "summary": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets."
-    },
-    {
-      "title": "State pension and child maintenance sites back online after cyber-attack",
-      "url": "https://www.bbc.co.uk/news/articles/c64gnrgdxex7o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-04T19:29:18.000Z",
-      "category": "Business",
-      "source": "BBC News",
-      "summary": "Millions were affected by services being pulled offline, with officials slowly restoring systems."
     }
   ]
 }
