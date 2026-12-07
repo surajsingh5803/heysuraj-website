@@ -1,30 +1,78 @@
 {
-  "generatedAt": "2026-12-06T20:42:18.863Z",
+  "generatedAt": "2026-12-07T08:33:05.335Z",
   "sourceMethod": "Scheduled source-linked RSS headline feed. No full article retrieval. Verify the linked article for details.",
   "items": [
     {
-      "title": "Gambian president wins third term in tight election",
-      "url": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-06T18:53:33.000Z",
-      "category": "World",
+      "title": "'You do you' - three ways to stop overspending in December",
+      "url": "https://www.bbc.co.uk/news/articles/cm5y1qvxlvedo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-07T07:51:33.000Z",
+      "category": "Business",
       "source": "BBC News",
-      "summary": "Adama Barrow narrowly beats his main rival and former vice-president Ousainu Darboe, results show."
+      "summary": "Sticking to a budget doesn't mean missing out and three experts share their tips on how to keep your spending in check."
     },
     {
-      "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
-      "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-06T18:02:44.000Z",
+      "title": "Zelensky warns UK that Russia 'hates you'",
+      "url": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-07T07:41:57.000Z",
       "category": "World",
       "source": "BBC News",
-      "summary": "The incoming Senate majority leader, who first won office in 1974, says that \"this is where I pass the baton\"."
+      "summary": "During a visit to the UK Ukraine's president says Russia will increase its hybrid attacks and target the financial markets."
     },
     {
-      "title": "French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival",
-      "url": "https://www.bbc.co.uk/news/articles/c83vge4n64qyo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-06T17:18:09.000Z",
+      "title": "Search for missing MH370 plane resumes as families cling to hope for answers",
+      "url": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-07T07:39:15.000Z",
       "category": "World",
       "source": "BBC News",
-      "summary": "French hard-right leader Marine Le Pen is a one-time ally of the Italian president, who introduced her at the annual political event."
+      "summary": "The Malaysia Airlines jet vanished in 2014, sparking one of the largest search operations in aviation history."
+    },
+    {
+      "title": "New 23-hour-a-day Wall Street trading kicks off in Asia",
+      "url": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-07T04:25:00.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "Investors in key Asian financial hubs can now more easily trade US shares during their own working day."
+    },
+    {
+      "title": "Eisenkot says he has formed a government to replace Netanyahu as Israeli PM",
+      "url": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-07T01:32:32.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "The former military chief said he had no choice but to form an \"emergency government\" before continuing negotiations to broaden his coalition."
+    },
+    {
+      "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
+      "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-07T00:45:21.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "The pilot ejected and was rescued by a drone boat after the F-16 fighter jet was accidentally targeted by another US aircraft."
+    },
+    {
+      "title": "India wants to be a chip powerhouse. What's standing in its way?",
+      "url": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-07T00:28:13.000Z",
+      "category": "Business",
+      "source": "BBC News",
+      "summary": "Despite a government push, catching up with Taiwan or South Korea will take time, say experts."
+    },
+    {
+      "title": "Will more budget airlines go bankrupt and ticket prices go up?",
+      "url": "https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-07T00:05:38.000Z",
+      "category": "Business",
+      "source": "BBC News",
+      "summary": "Airlines are struggling with a deep and sustained rise in fuel costs triggered by the Middle East conflict."
+    },
+    {
+      "title": "The powerful figures and detail behind Man City deception - over 958 pages",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-06T18:46:09.000Z",
+      "category": "Business",
+      "source": "BBC News",
+      "summary": "BBC Sport looks at the key points from the 958-page judgement of an independent commission into Man City's financial breaches."
     },
     {
       "title": "Iran says women can ride motorcycles - but only if they wear a hijab",
@@ -51,38 +99,6 @@
       "summary": "Jonathan Reynolds says blocking progress in the sector would see the UK lose access to new models."
     },
     {
-      "title": "Burnham's meetings with Man City to be published 'shortly', minister says",
-      "url": "https://www.bbc.co.uk/news/articles/ckq6eq6l16zyo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-06T12:58:27.000Z",
-      "category": "Business",
-      "source": "BBC News",
-      "summary": "Burnham has faced pressure over his meetings with the club, since it was charged with Premier League rule breaches."
-    },
-    {
-      "title": "Hamas military chief killed in overnight Gaza strike",
-      "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-06T12:17:02.000Z",
-      "category": "World",
-      "source": "BBC News",
-      "summary": "The IDF says Nafez Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\"."
-    },
-    {
-      "title": "Two British men freed after 18 years in Dubai prison",
-      "url": "https://www.bbc.co.uk/news/articles/c6x208vg39yvo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-06T11:04:08.000Z",
-      "category": "Business",
-      "source": "BBC News",
-      "summary": "Ryan Cornelius and Charles Ridley completed their 10-year prison sentences in 2018, but UAE authorities extended their detention."
-    },
-    {
-      "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
-      "url": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-06T10:51:18.000Z",
-      "category": "World",
-      "source": "BBC News",
-      "summary": "Thousands gathered in Sydney to commemorate a year since a deadly mass shooting at a Hanukkah celebration."
-    },
-    {
       "title": "Hits, misses and hidden gems - the games that made 2026",
       "url": "https://www.bbc.co.uk/news/articles/cwm25d75l8gro?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-06T10:17:43.000Z",
@@ -97,14 +113,6 @@
       "category": "Business",
       "source": "BBC News",
       "summary": "Big Tech allied itself with Trump's Republicans. Soon, the Democrats will control Congress - and executives are rethinking"
-    },
-    {
-      "title": "Do you need a back-up bank account? Why millions of people already have one",
-      "url": "https://www.bbc.co.uk/news/articles/c6174zezjlvzo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-06T00:57:49.000Z",
-      "category": "Business",
-      "source": "BBC News",
-      "summary": "From putting money aside to making budgeting easier, there are plenty of reasons why people have more than one account."
     },
     {
       "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
@@ -137,14 +145,6 @@
       "category": "Technology",
       "source": "BBC News",
       "summary": "An AI chatbot modelled on a real person has gone viral - with some clips of its interactions being viewed more than 70 million times."
-    },
-    {
-      "title": "The biggest revelations of Jensen Huang's week in Washington",
-      "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-05T02:08:26.000Z",
-      "category": "Technology",
-      "source": "BBC News",
-      "summary": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings."
     }
   ]
 }
