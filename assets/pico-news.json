@@ -1,134 +1,134 @@
 {
-  "generatedAt": "2026-12-09T11:40:58.633Z",
+  "generatedAt": "2026-12-10T03:19:05.936Z",
   "sourceMethod": "Scheduled source-linked RSS headline feed. No full article retrieval. Verify the linked article for details.",
   "items": [
     {
-      "title": "TikTok first company to be fined under Australia's social media ban",
+      "title": "More kids on Instagram and TikTok than before Australia's social media ban, survey shows",
       "url": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-09T11:01:36.000Z",
-      "category": "World",
-      "source": "BBC News",
-      "summary": "The company is fined £184,000 after the government accuses it of breaching restrictions for under-16s."
-    },
-    {
-      "title": "Hacking suspects face online curbs in UK cyber crime action plan",
-      "url": "https://www.bbc.co.uk/news/articles/c962prvj77pmo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-09T10:44:41.000Z",
+      "publishedAt": "2026-12-10T03:04:24.000Z",
       "category": "Technology",
       "source": "BBC News",
-      "summary": "Cyber Risk Orders could work like Anti-Social Behaviour Orders did, but the government is yet to give details as part of their Cyber Action Plan."
+      "summary": "More children reported using eight out of ten platforms than they did before the ban came into effect."
     },
     {
-      "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
-      "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-09T10:33:42.000Z",
-      "category": "World",
-      "source": "BBC News",
-      "summary": "Yemen's Iran-backed Houthi rebels warned they were preparing to strike the Kingdom Tower before the attack on Tuesday night."
-    },
-    {
-      "title": "Ferrari boss says controversial EV was launched in wrong colour",
-      "url": "https://www.bbc.co.uk/news/articles/c6qj5pe2znj9o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-09T09:57:07.000Z",
+      "title": "Nvidia cuts Jensen Huang's salary to $1 and warns of potential fines after alleged China spy scandal",
+      "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-10T02:58:01.000Z",
       "category": "Business",
       "source": "BBC News",
-      "summary": "The luxury car brand faced a fierce fan backlash when the Luce was unveiled in May."
+      "summary": "Huang's conduct has led to several investigations into Nvidia's operations."
+    },
+    {
+      "title": "More teetotallers, more trade wars - the woes facing California's wine industry",
+      "url": "https://www.bbc.co.uk/news/articles/crx20e1vw5gno?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-10T00:00:10.000Z",
+      "category": "Business",
+      "source": "BBC News",
+      "summary": "Sales of the state's wines have been falling, but dynamic smaller producers are still growing."
+    },
+    {
+      "title": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
+      "url": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-09T21:41:34.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "The opposition leader needs a simple majority in a confidence vote currently scheduled for Thursday to succeed Prime Minister Benjamin Netanyahu."
+    },
+    {
+      "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
+      "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-09T21:02:37.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "It comes after Trump called higher interest rates \"very unfair\" and said lower rates would help the government pay down its debt."
+    },
+    {
+      "title": "UK government drops JCB from event after claims it sold diggers to Russia",
+      "url": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-09T20:30:14.000Z",
+      "category": "Business",
+      "source": "BBC News",
+      "summary": "The company said it opposes Russia's war in Ukraine and has acted within 'the letter and the spirit of the law'."
+    },
+    {
+      "title": "Diana's iconic 'revenge dress' sells for $5.8m at New York auction",
+      "url": "https://www.bbc.co.uk/news/articles/cq8e083wdly0o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-09T19:29:10.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "The late princess wore the evening dress to a dinner after then-Prince Charles publicly admitted to an affair during their marriage. Its auction just broke a record."
+    },
+    {
+      "title": "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
+      "url": "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-09T19:25:51.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "In an interview, Zelensky had accused the Trump administration of not wanting Ukraine to win the war against Russia."
+    },
+    {
+      "title": "NI numbers and account information stolen in Hargreaves Lansdown cyber-attack",
+      "url": "https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-09T19:19:54.000Z",
+      "category": "Business",
+      "source": "BBC News",
+      "summary": "Other personal information including names and dates of birth was compromised in the incident."
+    },
+    {
+      "title": "Businesses told to patch systems over vulnerability in Microsoft software",
+      "url": "https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-09T19:05:08.000Z",
+      "category": "Business",
+      "source": "BBC News",
+      "summary": "The NCSC says the weakness could allow malicious actors to remotely execute code on a computer."
+    },
+    {
+      "title": "Megaspeed denies links to man accused of diverting Nvidia chips to China",
+      "url": "https://www.bbc.co.uk/news/articles/c6jd7pvllve8o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-09T17:45:48.000Z",
+      "category": "Business",
+      "source": "BBC News",
+      "summary": "Megaspeed's boss said a man claiming to act on the company's behalf was 'never authorised' to do so."
+    },
+    {
+      "title": "Elephant grave offers rare glimpse into life of early humans",
+      "url": "https://www.bbc.co.uk/news/articles/cr8943k4890lo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-09T16:15:16.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "The remains of a giant elephant have provided a rare glimpse into the lives of some of the earliest humans."
+    },
+    {
+      "title": "Germany's Merz heavily criticised as far-right AfD takes charge in eastern state",
+      "url": "https://www.bbc.co.uk/news/articles/cw5y177rm3rlo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-09T15:45:58.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "Opponents have accused Merz of a failure of leadership after the AfD won a vote to take control of Saxony-Anhalt."
+    },
+    {
+      "title": "AI warning from doctors as families blame ChatGPT for sons' deaths",
+      "url": "https://www.bbc.co.uk/news/articles/cq33gp6jex61o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-09T13:09:45.000Z",
+      "category": "Technology",
+      "source": "BBC News",
+      "summary": "Families of two teenagers want more awareness of what young people may face if they treat AI as a friend."
     },
     {
       "title": "Anthropic tries to block Claude AI from being used to crack security systems",
       "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-09T09:49:37.000Z",
-      "category": "World",
+      "publishedAt": "2026-12-09T13:08:04.000Z",
+      "category": "Technology",
       "source": "BBC News",
       "summary": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks."
     },
     {
       "title": "Iran in public shutdown over flu outbreak and gas shortages",
       "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-09T07:55:55.000Z",
+      "publishedAt": "2026-12-09T12:49:43.000Z",
       "category": "World",
       "source": "BBC News",
       "summary": "Iranian leaders have warned people that this winter will be worse because of US attacks on its gas infrastructure."
-    },
-    {
-      "title": "JCB boss called before MPs over claims its diggers are being sold to Russia",
-      "url": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-09T07:34:38.000Z",
-      "category": "Business",
-      "source": "BBC News",
-      "summary": "The company said it opposes Russia's war in Ukraine and has acted within 'the letter and the spirit of the law'."
-    },
-    {
-      "title": "AI warning from doctors as families blame ChatGPT for sons' deaths",
-      "url": "https://www.bbc.co.uk/news/articles/cq33gp6jex61o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-09T06:45:37.000Z",
-      "category": "Technology",
-      "source": "BBC News",
-      "summary": "Families of two teenagers want more awareness of what young people may face if they treat AI as a friend."
-    },
-    {
-      "title": "'No timeline' for return of online shopping at Australia's largest supermarket after cyber-attack",
-      "url": "https://www.bbc.co.uk/news/articles/c8lydp7pgr76o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-09T06:25:30.000Z",
-      "category": "Technology",
-      "source": "BBC News",
-      "summary": "Woolworths shoppers suffer a second day of chaos after what the retailer has called a 'criminal cyber-attack'."
-    },
-    {
-      "title": "Nurses, rescuers and a librarian: Tracing the dozens killed in a Russian attack in Ukraine",
-      "url": "https://www.bbc.co.uk/news/articles/cqj9mrgmmyw8o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-09T05:54:58.000Z",
-      "category": "World",
-      "source": "BBC News",
-      "summary": "A month on from the strikes in Komyshuvakha, the BBC has spoken to friends and relatives of the dead."
-    },
-    {
-      "title": "Are you one of the millions who will get a £10 Christmas bonus?",
-      "url": "https://www.bbc.co.uk/news/articles/cv8e08le9z0eo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-09T00:00:11.000Z",
-      "category": "Business",
-      "source": "BBC News",
-      "summary": "Nearly 19 million people will receive a small amount of free money from the government in the run-up to Christmas."
-    },
-    {
-      "title": "A resurgence for the soap that grows on trees",
-      "url": "https://www.bbc.co.uk/news/articles/cmx29j2918xro?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-09T00:00:08.000Z",
-      "category": "Business",
-      "source": "BBC News",
-      "summary": "After centuries of use as a cleaning product, start-ups want to use soapnuts on a commercial scale."
-    },
-    {
-      "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
-      "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-08T18:58:15.000Z",
-      "category": "World",
-      "source": "BBC News",
-      "summary": "Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia."
-    },
-    {
-      "title": "World on borrowed time with AI safety, Microsoft warns",
-      "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-08T17:47:05.000Z",
-      "category": "Technology",
-      "source": "BBC News",
-      "summary": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting."
-    },
-    {
-      "title": "Far right takes power in German state for first time since World War Two",
-      "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-08T16:56:50.000Z",
-      "category": "World",
-      "source": "BBC News",
-      "summary": "Germany's chancellor warns of a \"profound turning-point\" after the AfD's Ulrich Siegmund becomes leader of Saxony-Anhalt."
-    },
-    {
-      "title": "'Knock louder!' - Parcel delivery firms may face stricter rules",
-      "url": "https://www.bbc.co.uk/news/articles/cwrkgp42n6rpo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-08T13:37:16.000Z",
-      "category": "Business",
-      "source": "BBC News",
-      "summary": "Regulator Ofcom says too many customers are experiencing difficulties with parcel deliveries."
     }
   ]
 }
