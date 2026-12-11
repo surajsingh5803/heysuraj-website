@@ -1,62 +1,142 @@
 {
-  "generatedAt": "2026-12-10T23:05:09.122Z",
+  "generatedAt": "2026-12-11T15:23:05.750Z",
   "sourceMethod": "Scheduled source-linked RSS headline feed. No full article retrieval. Verify the linked article for details.",
   "items": [
     {
-      "title": "Netanyahu ousted as Israel's PM after Gadi Eisenkot wins confidence vote",
-      "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-10T21:51:00.000Z",
+      "title": "Children allowed to keep gold jewellery worth €28,000 found in German woods",
+      "url": "https://www.bbc.co.uk/news/articles/c6z745dg4q7go?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-11T15:11:21.000Z",
       "category": "World",
       "source": "BBC News",
-      "summary": "The former military chief vowed to \"change the course\" of the country after replacing Israel's longest-serving prime minister."
+      "summary": "The children found the jewellery hidden inside a glass jar wrapped in two plastic bags in May."
     },
     {
-      "title": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
+      "title": "Car bomb kills three senior Ukrainian military figures in centre of Kyiv",
+      "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-11T14:22:47.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "Brig Gen Serhiy Sirchenko is the highest-ranking Ukrainian soldier figure killed for 12 years, in a series of deadly attacks on Ukraine."
+    },
+    {
+      "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
+      "url": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-11T13:53:36.000Z",
+      "category": "Business",
+      "source": "BBC News",
+      "summary": "Benchmark oil prices fall after events in US and Israel prompt hopes of an easing to hostilities in the Middle East."
+    },
+    {
+      "title": "Drivers charged up to 12p more per litre for petrol in 'blackspots'",
+      "url": "https://www.bbc.co.uk/news/articles/cky97rvwd9eyo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-11T13:47:05.000Z",
+      "category": "Business",
+      "source": "BBC News",
+      "summary": "The competition regulator said garages charged more in areas where there were fewer retailers competing."
+    },
+    {
+      "title": "NHS contract with Palantir to cost three times original estimate",
+      "url": "https://www.bbc.co.uk/news/articles/c8vg2eyxppw9o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-11T13:44:53.000Z",
+      "category": "Business",
+      "source": "BBC News",
+      "summary": "The original estimate was £163m over five years until 2029, but the NHS now expects to spend £570m."
+    },
+    {
+      "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
+      "url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-11T12:45:01.000Z",
+      "category": "Technology",
+      "source": "BBC News",
+      "summary": "The security researcher at the centre of the breach says he exposed flaws in six countries' immigration systems allowing him to access millions of passports and visas."
+    },
+    {
+      "title": "Punch, the internet-famous monkey, dies aged one at Japanese zoo",
+      "url": "https://www.bbc.co.uk/news/articles/c3y0x4zqzrplo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-11T12:32:25.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "The macaque went viral online after being spotted hugging a stuffed toy given to him as a substitute for his mother."
+    },
+    {
+      "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
+      "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-11T11:40:39.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "The US president invites Gadi Eisenkot to visit the White House as the new Israeli government takes office after ousting Benjamin Netanyahu."
+    },
+    {
+      "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
       "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-10T21:17:19.000Z",
+      "publishedAt": "2026-12-11T11:15:53.000Z",
       "category": "Business",
       "source": "BBC News",
       "summary": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security."
     },
     {
-      "title": "Buyer of Princess Diana's $5.8m 'revenge dress' revealed",
-      "url": "https://www.bbc.co.uk/news/articles/c3x29kng1j7vo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-10T21:05:53.000Z",
+      "title": "UK economy stalls in October but overall growth robust",
+      "url": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-11T10:07:51.000Z",
+      "category": "Business",
+      "source": "BBC News",
+      "summary": "The economy failed to grow in October, which was weaker than analysts had expected."
+    },
+    {
+      "title": "Eritreans flee to the mountains as military call-up intensifies",
+      "url": "https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-11T08:02:42.000Z",
       "category": "World",
       "source": "BBC News",
-      "summary": "The buyer plans to display the iconic dress that Princess Diana wore in 1994 as part of an exhibit in Paris next summer."
+      "summary": "The authorities are doubling down on a military call-up - targeting school dropouts and those in their 70s."
+    },
+    {
+      "title": "Who is Time Person of The Year Dario Amodei?",
+      "url": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-11T04:44:15.000Z",
+      "category": "Technology",
+      "source": "BBC News",
+      "summary": "It comes as advances made by AI are triggering increased concerns about the technology."
+    },
+    {
+      "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
+      "url": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-11T04:17:38.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "The Maldives has declared a state of national disaster ahead of Cyclone Kaani."
+    },
+    {
+      "title": "India-Bangladesh water treaty set to expire with no deal in sight",
+      "url": "https://www.bbc.co.uk/news/articles/cm62p1xjx365o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-11T00:42:04.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "Bangladesh accuses India of stalling negotiations to renew the water-sharing treaty that expires this week."
+    },
+    {
+      "title": "Why packaging is becoming collectable",
+      "url": "https://www.bbc.co.uk/news/articles/cv4g171z0e99o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-11T00:02:31.000Z",
+      "category": "Business",
+      "source": "BBC News",
+      "summary": "Packaging is becoming more elaborate as shoppers look for something to keep or to show off online."
+    },
+    {
+      "title": "From Christmas parties to leaving dos: Should you always go to work socials?",
+      "url": "https://www.bbc.co.uk/news/articles/cm62y945g52wo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-11T00:01:36.000Z",
+      "category": "Business",
+      "source": "BBC News",
+      "summary": "Whether it's an informal drink or meal, or an organised work social or Christmas party, spending time with your colleagues outside of work can divide opinion."
     },
     {
       "title": "AI firms want Australia to change copyright laws - artists are crying foul",
       "url": "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-10T19:28:58.000Z",
-      "category": "World",
+      "category": "Technology",
       "source": "BBC News",
-      "summary": "Artists fear the changes could weaken copyright laws , tunring the county into \"a kind of pariah\"."
-    },
-    {
-      "title": "Ukrainian strike on Russian city of Taganrog kills 14, authorities say",
-      "url": "https://www.bbc.co.uk/news/articles/cme87k3j64w9o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-10T19:23:11.000Z",
-      "category": "World",
-      "source": "BBC News",
-      "summary": "Nine people were still missing following the attack on Wednesday, local authorities said."
-    },
-    {
-      "title": "Canada has been quietly building its first ever foreign spy service, Carney says",
-      "url": "https://www.bbc.co.uk/news/articles/cmqj51yddq10o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-10T18:01:01.000Z",
-      "category": "World",
-      "source": "BBC News",
-      "summary": "Canada is the only G7 nation without its own dedicate foreign spy service like the CIA or MI6, and has relied on intelligence collected from allies."
-    },
-    {
-      "title": "New York City Mayor Mamdani apologised for response to subway attack, community leaders say",
-      "url": "https://www.bbc.co.uk/news/articles/c3y0x45nk08ro?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-10T17:31:39.000Z",
-      "category": "World",
-      "source": "BBC News",
-      "summary": "The New York mayor said he reacted late to the fatal beating of a Chinese chef, according to those who met him."
+      "summary": "Artists fear the changes could weaken copyright laws, turning the country into \"a kind of pariah\"."
     },
     {
       "title": "ChatGPT spots man is having stroke in chat about tech support",
@@ -65,86 +145,6 @@
       "category": "Technology",
       "source": "BBC News",
       "summary": "ChatGPT noticed jumbled words in his messages and urged him to seek medical attention."
-    },
-    {
-      "title": "Subject of 'real-life Truman Show' says TV hoax left him angry and embarrassed",
-      "url": "https://www.bbc.co.uk/news/articles/c59vw2yyp737o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-10T15:21:37.000Z",
-      "category": "World",
-      "source": "BBC News",
-      "summary": "Danish comedian Rasmus Wallbridge was told he was the subject of a documentary but it was an elaborate prank."
-    },
-    {
-      "title": "Iceland supermarket bought jet before boss was made UK cost-of-living champion",
-      "url": "https://www.bbc.co.uk/news/articles/cwly4e14vxxzo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-10T14:17:21.000Z",
-      "category": "Business",
-      "source": "BBC News",
-      "summary": "Iceland bought a private executive jet shortly before its boss was made the government's cost-of-living tsar."
-    },
-    {
-      "title": "Hargreaves Lansdown customers struggle to access checking service after cyber-attack",
-      "url": "https://www.bbc.co.uk/news/articles/c8lydr5k9wryo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-10T13:26:22.000Z",
-      "category": "Business",
-      "source": "BBC News",
-      "summary": "Customers tell the BBC they are struggling to access a credit and identity monitoring service the firm has directed them towards."
-    },
-    {
-      "title": "Royal Mail six-day delivery duty may need to change, regulator says",
-      "url": "https://www.bbc.co.uk/news/articles/cw8r72k8kp0xo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-10T12:48:14.000Z",
-      "category": "Business",
-      "source": "BBC News",
-      "summary": "Royal Mail must currently deliver letters to UK addresses six days a week under its Universal Service Obligation."
-    },
-    {
-      "title": "A £17 foundation bought online left a burning rash. Here's how to spot fake make-up",
-      "url": "https://www.bbc.co.uk/news/articles/cqrmgvd2dg8mo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-10T12:03:26.000Z",
-      "category": "Business",
-      "source": "BBC News",
-      "summary": "Giorgia Aloi details the skin reaction her mother got from a counterfeit foundation and experts share tips on how to spot the fakes."
-    },
-    {
-      "title": "Data of 1.7 million passengers stolen in Singapore Changi airport hack",
-      "url": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-10T11:25:53.000Z",
-      "category": "Technology",
-      "source": "BBC News",
-      "summary": "The airport is now warning passengers to be on alert for scam calls or emails."
-    },
-    {
-      "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
-      "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-10T10:10:25.000Z",
-      "category": "Business",
-      "source": "BBC News",
-      "summary": "Huang's conduct has led to several investigations into Nvidia's operations."
-    },
-    {
-      "title": "Ofcom not 'shying away from fight' with tech firms on under-16s social media ban",
-      "url": "https://www.bbc.co.uk/news/articles/c84gnypv12qxo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-10T08:18:07.000Z",
-      "category": "Technology",
-      "source": "BBC News",
-      "summary": "The regulator is laying out draft guidance for sites to stop under-16s accessing sites from 26 May."
-    },
-    {
-      "title": "More kids on Instagram and TikTok than before Australia's social media ban, survey shows",
-      "url": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-10T03:04:24.000Z",
-      "category": "Technology",
-      "source": "BBC News",
-      "summary": "More children reported using eight out of ten platforms than they did before the ban came into effect."
-    },
-    {
-      "title": "More teetotallers, more trade wars - the woes facing California's wine industry",
-      "url": "https://www.bbc.co.uk/news/articles/crx20e1vw5gno?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-10T00:00:10.000Z",
-      "category": "Business",
-      "source": "BBC News",
-      "summary": "Sales of the state's wines have been falling, but dynamic smaller producers are still growing."
     }
   ]
 }
