@@ -1,78 +1,110 @@
 {
-  "generatedAt": "2026-12-13T21:55:29.348Z",
+  "generatedAt": "2026-12-14T14:29:18.493Z",
   "sourceMethod": "Scheduled source-linked RSS headline feed. No full article retrieval. Verify the linked article for details.",
   "items": [
     {
-      "title": "Serbia explosion death toll rises to 14 as thousands still displaced",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-13T20:59:41.000Z",
+      "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
+      "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-14T14:14:09.000Z",
       "category": "World",
       "source": "BBC News",
-      "summary": "The cause of the blast in Barič, which injured more than 1,700 people, remains unclear and officials have warned against speculation."
+      "summary": "It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack."
     },
     {
-      "title": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
-      "url": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-13T19:22:18.000Z",
+      "title": "Nigeria is world's second-deadliest conflict nation after Ukraine - report",
+      "url": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-14T14:11:36.000Z",
       "category": "World",
       "source": "BBC News",
-      "summary": "More than 100 rallies were held on Saturday in at least 84 cities as protesters demanded accountability for the killing of \"Jacky\" and better public safety."
+      "summary": "Violence has also raised concerns ahead of the January 2027 presidential election."
     },
     {
-      "title": "A year on from Bondi shooting, a divided Australia looks for hope",
-      "url": "https://www.bbc.co.uk/news/articles/c3dx1e4l99yno?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-13T19:02:42.000Z",
-      "category": "World",
-      "source": "BBC News",
-      "summary": "Australia's image of itself - a harmonious, safe nation - remains shattered by the tragedy."
-    },
-    {
-      "title": "TV actor Lee Majors dies aged 87",
-      "url": "https://www.bbc.co.uk/news/articles/cqx2wzne0v47o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-13T16:43:12.000Z",
-      "category": "World",
-      "source": "BBC News",
-      "summary": "Majors skyrocketed to fame in the 1960s to 1980s, with TV roles in The Fall Guy and The Six Million Dollar Man."
-    },
-    {
-      "title": "Republicans win last two House seats of midterms following Louisiana runoffs",
-      "url": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-13T11:33:40.000Z",
-      "category": "World",
-      "source": "BBC News",
-      "summary": "Saturday's vote was triggered after no candidate won a majority in November's midterm elections."
-    },
-    {
-      "title": "Smoke rises from site of Serbia blast as cause remains unclear",
-      "url": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-13T10:38:08.000Z",
-      "category": "World",
-      "source": "BBC News",
-      "summary": "The blast killed 13 people and injured almost 1,800 others, with residents still not allowed to return to their homes."
-    },
-    {
-      "title": "Palace warning over Andrew bankers' North Korea links",
-      "url": "https://www.bbc.co.uk/news/articles/c64gnyz3ryepo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-13T06:01:25.000Z",
+      "title": "AJ Bell latest firm hit by suspected cyber attack",
+      "url": "https://www.bbc.co.uk/news/articles/c63rgez27zp9o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-14T13:31:30.000Z",
       "category": "Business",
       "source": "BBC News",
-      "summary": "The Palace relayed information about ex-Prince Andrew's business associates to a foreign government."
+      "summary": "The investment firm says it has \"identified a security incident\" and is contacting affected customers."
     },
     {
-      "title": "Canada and India will cut or eliminate most bilateral tariffs, Carney says",
-      "url": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-13T03:36:30.000Z",
-      "category": "World",
-      "source": "BBC News",
-      "summary": "Leaders for the two countries say they have successfully concluded negotiations on a trade deal."
-    },
-    {
-      "title": "How to keep your parcels safe from thieves ahead of Christmas",
-      "url": "https://www.bbc.co.uk/news/articles/cm8x028v5l2yo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-13T01:30:35.000Z",
+      "title": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
+      "url": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-14T12:53:07.000Z",
       "category": "Business",
       "source": "BBC News",
-      "summary": "Experts share tips on how to prevent doorstep parcel theft and what to do if your parcel is stolen."
+      "summary": "A Meta spokesperson says it resolved the issues \"as quickly as possible\" and apologised to users."
+    },
+    {
+      "title": "Six soldiers killed and nine injured in drone attacks in Colombia, army says",
+      "url": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-14T12:38:03.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "Sunday's attacks come days after Colombian President Abelardo de la Espriella said his helicopter was targeted in a drone strike last week."
+    },
+    {
+      "title": "Russia likely to step up hybrid warfare against Europe, UK armed forces chief warns",
+      "url": "https://www.bbc.co.uk/news/articles/c6zxvz1k5rneo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-14T12:36:25.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "Sir Richard Knighton tells the BBC intelligence also suggests Russia is highly likely to intensify pressure on Ukraine next year."
+    },
+    {
+      "title": "BP agrees $3.6bn deal to exit North Sea after 60 years",
+      "url": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-14T12:31:22.000Z",
+      "category": "Business",
+      "source": "BBC News",
+      "summary": "The move is likely to trigger fresh debate about Britain's energy strategy and the future of its oil and gas industry."
+    },
+    {
+      "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
+      "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-14T09:43:56.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "Dozens are believed to be trapped as the quake in Gansu collapsed buildings and homes."
+    },
+    {
+      "title": "Burnham says he will call out Putin if he joins G20 via video",
+      "url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-14T09:15:49.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president."
+    },
+    {
+      "title": "Race to find survivors as dozens feared trapped in India coal mine",
+      "url": "https://www.bbc.co.uk/news/articles/c32l5875vrpqo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-14T06:57:45.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "More than 50 workers are feared trapped underground after an explosion at a coal mine in West Bengal."
+    },
+    {
+      "title": "Anthropic boss says 'we don't know how' AI models work",
+      "url": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-14T04:45:19.000Z",
+      "category": "Business",
+      "source": "BBC News",
+      "summary": "\"It's a little bit more like growing a plant than it is like designing a bridge,\" Amodei told the BBC's US news partner CBS."
+    },
+    {
+      "title": "Should I ask my family to pay towards Christmas dinner?",
+      "url": "https://www.bbc.co.uk/news/articles/cm62p4rgnndeo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-14T00:01:45.000Z",
+      "category": "Business",
+      "source": "BBC News",
+      "summary": "Sharing the cost can ease the financial burden, but asking guests to chip in may feel awkward."
+    },
+    {
+      "title": "Should India's bank customers be worried about their money?",
+      "url": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-13T23:34:11.000Z",
+      "category": "Technology",
+      "source": "BBC News",
+      "summary": "Global attacks are fuelling customer fears, even as lenders strengthen safeguards."
     },
     {
       "title": "The hunt for missing flight MH370 is back on - but will finding it solve the mystery?",
@@ -94,7 +126,7 @@
       "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
       "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-12T11:14:55.000Z",
-      "category": "Business",
+      "category": "Technology",
       "source": "BBC News",
       "summary": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted"
     },
@@ -102,7 +134,7 @@
       "title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
       "url": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-11T21:49:15.000Z",
-      "category": "Business",
+      "category": "Technology",
       "source": "BBC News",
       "summary": "The Nvidia boss's testimony to US lawmakers has raised more questions over his approach to national security issues."
     },
@@ -113,38 +145,6 @@
       "category": "Technology",
       "source": "BBC News",
       "summary": "The security researcher at the centre of the breach says he exposed flaws in six countries' immigration systems allowing him to access millions of passports and visas."
-    },
-    {
-      "title": "Flaws exposed by an 'ethical hacker' highlight increasingly fragile-looking cyber systems",
-      "url": "https://www.bbc.co.uk/news/articles/c6gm3dmwye4yo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-11T16:21:44.000Z",
-      "category": "Technology",
-      "source": "BBC News",
-      "summary": "Eaton Zveare is a hacker who tries to find weaknesses before criminals can - but AI is changing the game."
-    },
-    {
-      "title": "Acorn Computers co-founder Chris Curry dies aged 80",
-      "url": "https://www.bbc.co.uk/news/articles/cw62p1pevy79o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-11T16:02:35.000Z",
-      "category": "Technology",
-      "source": "BBC News",
-      "summary": "Curry developed the BBC Micro computers, which introduced a generation of British schoolchildren to IT."
-    },
-    {
-      "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
-      "url": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-11T13:53:36.000Z",
-      "category": "Technology",
-      "source": "BBC News",
-      "summary": "Benchmark oil prices fall after events in US and Israel prompt hopes of an easing to hostilities in the Middle East."
-    },
-    {
-      "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
-      "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-11T11:15:53.000Z",
-      "category": "Technology",
-      "source": "BBC News",
-      "summary": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security."
     }
   ]
 }
