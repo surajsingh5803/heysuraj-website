@@ -1,30 +1,126 @@
 {
-  "generatedAt": "2026-12-16T08:41:46.354Z",
+  "generatedAt": "2026-12-16T21:13:40.374Z",
   "sourceMethod": "Scheduled source-linked RSS headline feed. No full article retrieval. Verify the linked article for details.",
   "items": [
     {
-      "title": "UK inflation rate remains at 3.6%",
+      "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+      "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-16T20:46:34.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights."
+    },
+    {
+      "title": "New BBC licence fee plan for every household set out by culture secretary",
+      "url": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-16T20:13:46.000Z",
+      "category": "Business",
+      "source": "BBC News",
+      "summary": "BBC director general Matt Brittin welcomed the plan saying the BBC now needed to \"reinvent\" how it delivered for the public."
+    },
+    {
+      "title": "Minnesota seeks arrest of immigration agent charged over Alex Pretti's death",
+      "url": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-16T19:26:16.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "A nationwide arrest warrant has been issued for Jesus Ochoa, who has been charged with murder over the killing of the US citizen."
+    },
+    {
+      "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+      "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-16T19:05:16.000Z",
+      "category": "Business",
+      "source": "BBC News",
+      "summary": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause."
+    },
+    {
+      "title": "Florida couple charged after pet raccoon kills baby at nursery",
+      "url": "https://www.bbc.co.uk/news/articles/cxlyl4ey63lqo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-16T17:46:06.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "Police allege the raccoon, which will be euthanised, was left \"free to roam\" at the home-operated nursery."
+    },
+    {
+      "title": "Cuba says it is releasing more than 700 prisoners ahead of Christmas",
+      "url": "https://www.bbc.co.uk/news/articles/cqvg200n0877o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-16T17:45:34.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "Only a handful are reported by opposition media to have so far been released, including some political prisoners."
+    },
+    {
+      "title": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
+      "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-16T16:54:50.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her."
+    },
+    {
+      "title": "Two arrested in fraud investigation at Evri",
+      "url": "https://www.bbc.co.uk/news/articles/ck782pyp35jeo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-16T16:53:13.000Z",
+      "category": "Business",
+      "source": "BBC News",
+      "summary": "The arrests follow claims Evri defrauded couriers by manipulating how parcels were categorised."
+    },
+    {
+      "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
+      "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-16T14:30:12.000Z",
+      "category": "Technology",
+      "source": "BBC News",
+      "summary": "Howard Lutnick will testify before the Senate Banking Committee and can expect to be pressed on Nvidia's chips and China."
+    },
+    {
+      "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+      "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-16T14:22:58.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war."
+    },
+    {
+      "title": "France's National Rally criticised over plan to attend tribute to Auschwitz survivor",
+      "url": "https://www.bbc.co.uk/news/articles/cmpqrg33388yo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-16T14:21:56.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "Marine Le Pen said a national tribute was for the whole country after Ginette Kolinka's family urged the National Rally not to take part."
+    },
+    {
+      "title": "Travelodge criticised for ending bookings for rough sleepers",
+      "url": "https://www.bbc.co.uk/news/articles/c91436106dleo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-16T14:12:01.000Z",
+      "category": "Business",
+      "source": "BBC News",
+      "summary": "The budget chain said their hotels were not suitable places to house people brought in from the streets who often had \"complex needs\"."
+    },
+    {
+      "title": "Meta launches changes for teens in US following $18bn settlement",
+      "url": "https://www.bbc.co.uk/news/articles/cjzx9lrrnwl1o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-16T13:31:55.000Z",
+      "category": "Technology",
+      "source": "BBC News",
+      "summary": "Teens will be told to take screen breaks and parents will be able to partly control their feeds."
+    },
+    {
+      "title": "What is happening to UK prices?",
+      "url": "https://www.bbc.co.uk/news/articles/c17rgd8e9gjo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-16T12:28:25.000Z",
+      "category": "Business",
+      "source": "BBC News",
+      "summary": "UK inflation rose in September, pushed up by higher petrol and diesel prices."
+    },
+    {
+      "title": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
       "url": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-16T08:32:32.000Z",
+      "publishedAt": "2026-12-16T09:11:30.000Z",
       "category": "Business",
       "source": "BBC News",
       "summary": "Lower prices for diesel and petrol have helped offset higher inflation in food and clothing, the Office for National Statistics said."
-    },
-    {
-      "title": "Government to propose £150 fee on all households to fund BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cqgklvze1lp2o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-16T07:59:26.000Z",
-      "category": "Business",
-      "source": "BBC News",
-      "summary": "The prime minister says \"everybody will be asked to contribute\" under the new model, which will see the licence fee cut from £180."
-    },
-    {
-      "title": "Tesco plans grocery deliveries by drone",
-      "url": "https://www.bbc.co.uk/news/articles/cw143dyg47m4o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-16T07:44:32.000Z",
-      "category": "Business",
-      "source": "BBC News",
-      "summary": "If the trial gets the go-ahead it could be an important step towards the wider use of drones for deliveries."
     },
     {
       "title": "Australian retail giant Woolworths says hacked websites will be down until next year",
@@ -43,108 +139,12 @@
       "summary": "New dedicated signs have been developed for 100 artificial intelligence terms in British Sign Language (BSL)."
     },
     {
-      "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
-      "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-16T05:55:59.000Z",
-      "category": "Business",
-      "source": "BBC News",
-      "summary": "Howard Lutnick will testify before the Senate Banking Committee and can expect to be pressed on Nvidia's chips and China."
-    },
-    {
-      "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
-      "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-16T05:53:15.000Z",
-      "category": "World",
-      "source": "BBC News",
-      "summary": "The two-day summit hosted at Trump's golf resort in Miami ends with the war in Ukraine dominating discussions, while yielding little progress on AI regulation."
-    },
-    {
-      "title": "Kourtney Kardashian Barker's Lemme supplement brand sold in reported $1bn deal",
-      "url": "https://www.bbc.co.uk/news/articles/c3ewve4eqdrdo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-16T03:00:46.000Z",
-      "category": "Business",
-      "source": "BBC News",
-      "summary": "Lemme, co-founded by the reality star four years ago, produces wellness and dietary supplements for women."
-    },
-    {
-      "title": "G20 exposes rifts between Trump and allies on Russia",
-      "url": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-16T01:44:27.000Z",
-      "category": "World",
-      "source": "BBC News",
-      "summary": "The BBC's Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners."
-    },
-    {
       "title": "Watch: Trying out South Korea's free official AI chatbot",
       "url": "https://www.bbc.co.uk/news/videos/cwe9klvvydxyo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-15T23:08:57.000Z",
       "category": "Technology",
       "source": "BBC News",
       "summary": "Seoul correspondent Jake Kwon gives the government-backed \"AI for All\" service a go."
-    },
-    {
-      "title": "Russia and Ukraine begin largest prisoner exchange of the war",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-15T21:32:38.000Z",
-      "category": "World",
-      "source": "BBC News",
-      "summary": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month."
-    },
-    {
-      "title": "Seeing Leonardo da Vinci's Last Supper to get easier - but more expensive",
-      "url": "https://www.bbc.co.uk/news/articles/cjkgke6146yyo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-15T19:32:53.000Z",
-      "category": "World",
-      "source": "BBC News",
-      "summary": "The museum that houses the Italian Renaissance masterpiece will increase daily admissions while hiking ticket prices."
-    },
-    {
-      "title": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
-      "url": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-15T18:22:58.000Z",
-      "category": "World",
-      "source": "BBC News",
-      "summary": "The US president is expected to sit for his deposition from 19 January after lawyers reached an agreement on Tuesday."
-    },
-    {
-      "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
-      "url": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-15T18:02:43.000Z",
-      "category": "World",
-      "source": "BBC News",
-      "summary": "Co-founder Jack Clark says the so-called \"singularity\" - which has long been predicted by leading figures in AI - is under way."
-    },
-    {
-      "title": "AfD premier plans office to organise 'remigration' from eastern German state",
-      "url": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-15T17:02:38.000Z",
-      "category": "World",
-      "source": "BBC News",
-      "summary": "Ulrich Siegmund announces a string of policies including the highly contentious migrant plan in first speech as Saxony-Anhalt leader."
-    },
-    {
-      "title": "Tesla's self-driving system approved for whole of EU",
-      "url": "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-15T14:06:38.000Z",
-      "category": "Technology",
-      "source": "BBC News",
-      "summary": "Tesla says the approval is a \"positive step towards UK release\" of the technology, but campaigners have raised safety concerns."
-    },
-    {
-      "title": "Dangerous AI incident could be weeks away, warns PM",
-      "url": "https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-15T13:21:46.000Z",
-      "category": "Technology",
-      "source": "BBC News",
-      "summary": "Andy Burnham made the comments after meeting AI bosses on the sidelines of the G20 summit in Miami."
-    },
-    {
-      "title": "Sainsbury's hit by data breach as spate of cyber incidents continues",
-      "url": "https://www.bbc.co.uk/news/articles/c6wy94d84533o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-15T13:07:23.000Z",
-      "category": "Business",
-      "source": "BBC News",
-      "summary": "Names, phone numbers, email and home addresses are thought to have been infiltrated by criminals targeting its Food to Order website."
     }
   ]
 }
