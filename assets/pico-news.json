@@ -1,30 +1,134 @@
 {
-  "generatedAt": "2026-12-15T14:09:03.672Z",
+  "generatedAt": "2026-12-16T08:41:46.354Z",
   "sourceMethod": "Scheduled source-linked RSS headline feed. No full article retrieval. Verify the linked article for details.",
   "items": [
+    {
+      "title": "UK inflation rate remains at 3.6%",
+      "url": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-16T08:32:32.000Z",
+      "category": "Business",
+      "source": "BBC News",
+      "summary": "Lower prices for diesel and petrol have helped offset higher inflation in food and clothing, the Office for National Statistics said."
+    },
+    {
+      "title": "Government to propose £150 fee on all households to fund BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cqgklvze1lp2o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-16T07:59:26.000Z",
+      "category": "Business",
+      "source": "BBC News",
+      "summary": "The prime minister says \"everybody will be asked to contribute\" under the new model, which will see the licence fee cut from £180."
+    },
+    {
+      "title": "Tesco plans grocery deliveries by drone",
+      "url": "https://www.bbc.co.uk/news/articles/cw143dyg47m4o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-16T07:44:32.000Z",
+      "category": "Business",
+      "source": "BBC News",
+      "summary": "If the trial gets the go-ahead it could be an important step towards the wider use of drones for deliveries."
+    },
+    {
+      "title": "Australian retail giant Woolworths says hacked websites will be down until next year",
+      "url": "https://www.bbc.co.uk/news/articles/c804w0xqr0dqo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-16T07:42:40.000Z",
+      "category": "Technology",
+      "source": "BBC News",
+      "summary": "Dozens of Australian organisations have been hit by cyber-security incidents in recent weeks."
+    },
+    {
+      "title": "'Deepfake' among 100 new AI terms developed for BSL users",
+      "url": "https://www.bbc.co.uk/news/articles/c6kg7leedxvlo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-16T06:21:05.000Z",
+      "category": "Technology",
+      "source": "BBC News",
+      "summary": "New dedicated signs have been developed for 100 artificial intelligence terms in British Sign Language (BSL)."
+    },
+    {
+      "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
+      "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-16T05:55:59.000Z",
+      "category": "Business",
+      "source": "BBC News",
+      "summary": "Howard Lutnick will testify before the Senate Banking Committee and can expect to be pressed on Nvidia's chips and China."
+    },
+    {
+      "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+      "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-16T05:53:15.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "The two-day summit hosted at Trump's golf resort in Miami ends with the war in Ukraine dominating discussions, while yielding little progress on AI regulation."
+    },
+    {
+      "title": "Kourtney Kardashian Barker's Lemme supplement brand sold in reported $1bn deal",
+      "url": "https://www.bbc.co.uk/news/articles/c3ewve4eqdrdo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-16T03:00:46.000Z",
+      "category": "Business",
+      "source": "BBC News",
+      "summary": "Lemme, co-founded by the reality star four years ago, produces wellness and dietary supplements for women."
+    },
+    {
+      "title": "G20 exposes rifts between Trump and allies on Russia",
+      "url": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-16T01:44:27.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "The BBC's Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners."
+    },
+    {
+      "title": "Watch: Trying out South Korea's free official AI chatbot",
+      "url": "https://www.bbc.co.uk/news/videos/cwe9klvvydxyo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-15T23:08:57.000Z",
+      "category": "Technology",
+      "source": "BBC News",
+      "summary": "Seoul correspondent Jake Kwon gives the government-backed \"AI for All\" service a go."
+    },
+    {
+      "title": "Russia and Ukraine begin largest prisoner exchange of the war",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-15T21:32:38.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month."
+    },
+    {
+      "title": "Seeing Leonardo da Vinci's Last Supper to get easier - but more expensive",
+      "url": "https://www.bbc.co.uk/news/articles/cjkgke6146yyo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-15T19:32:53.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "The museum that houses the Italian Renaissance masterpiece will increase daily admissions while hiking ticket prices."
+    },
+    {
+      "title": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
+      "url": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-15T18:22:58.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "The US president is expected to sit for his deposition from 19 January after lawyers reached an agreement on Tuesday."
+    },
+    {
+      "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
+      "url": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-15T18:02:43.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "Co-founder Jack Clark says the so-called \"singularity\" - which has long been predicted by leading figures in AI - is under way."
+    },
+    {
+      "title": "AfD premier plans office to organise 'remigration' from eastern German state",
+      "url": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-15T17:02:38.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "Ulrich Siegmund announces a string of policies including the highly contentious migrant plan in first speech as Saxony-Anhalt leader."
+    },
     {
       "title": "Tesla's self-driving system approved for whole of EU",
       "url": "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-15T14:06:38.000Z",
-      "category": "Business",
+      "category": "Technology",
       "source": "BBC News",
       "summary": "Tesla says the approval is a \"positive step towards UK release\" of the technology, but campaigners have raised safety concerns."
-    },
-    {
-      "title": "Millions of drivers face possible payment delays after car finance compensation scheme axed",
-      "url": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-15T13:58:14.000Z",
-      "category": "Business",
-      "source": "BBC News",
-      "summary": "An estimated 19 million complaints are affected with the average payout to drivers expected to be around £829 per mis-sold agreement."
-    },
-    {
-      "title": "UK electric vehicle sales target to be cut by government",
-      "url": "https://www.bbc.co.uk/news/articles/ckn90ww23xg9o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-15T13:31:51.000Z",
-      "category": "Business",
-      "source": "BBC News",
-      "summary": "New petrol or diesel cars are due to be phased out by 2030 and by 2035 all new cars must be zero emission."
     },
     {
       "title": "Dangerous AI incident could be weeks away, warns PM",
@@ -35,116 +139,12 @@
       "summary": "Andy Burnham made the comments after meeting AI bosses on the sidelines of the G20 summit in Miami."
     },
     {
-      "title": "Russia and Ukraine to swap 3,000 prisoners in largest exchange of war",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-15T13:18:32.000Z",
-      "category": "World",
-      "source": "BBC News",
-      "summary": "The exchange will take place in Belarus on Tuesday and Wednesday, after the swap was agreed during talks in Abu Dhabi last month."
-    },
-    {
       "title": "Sainsbury's hit by data breach as spate of cyber incidents continues",
       "url": "https://www.bbc.co.uk/news/articles/c6wy94d84533o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-15T13:07:23.000Z",
       "category": "Business",
       "source": "BBC News",
       "summary": "Names, phone numbers, email and home addresses are thought to have been infiltrated by criminals targeting its Food to Order website."
-    },
-    {
-      "title": "South Africa's top court strikes down rape law in landmark ruling on consent",
-      "url": "https://www.bbc.co.uk/news/articles/ck792p1rv0xyo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-15T11:32:52.000Z",
-      "category": "World",
-      "source": "BBC News",
-      "summary": "The landmark ruling closes a legal loophole that denied some survivors of sexual violence justice."
-    },
-    {
-      "title": "Venezuela pardons more than 1,000 people detained over political protests",
-      "url": "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-15T11:21:45.000Z",
-      "category": "World",
-      "source": "BBC News",
-      "summary": "More than 141 political prisoners were released in the hours after the decree, an advocacy group confirmed."
-    },
-    {
-      "title": "Oklahoma town reels after police force quits following violent traffic stop",
-      "url": "https://www.bbc.co.uk/news/articles/cm5y15nqgyx4o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-15T11:00:17.000Z",
-      "category": "World",
-      "source": "BBC News",
-      "summary": "A police officer used a stun gun on a 70-year-old woman, causing a fallout that has led to events being cancelled."
-    },
-    {
-      "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
-      "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-15T10:24:52.000Z",
-      "category": "World",
-      "source": "BBC News",
-      "summary": "The US president was pushing back against criticism from European leaders of Russian President Vladimir Putin at the G20 summit in Miami."
-    },
-    {
-      "title": "Karan Johar on ending 'Koffee', single parenting and AI",
-      "url": "https://www.bbc.co.uk/news/videos/ckx27ze80x2zo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-15T10:00:20.000Z",
-      "category": "Technology",
-      "source": "BBC News",
-      "summary": "The BBC's Rajini Vaidyanathan sat down with the director-producer behind dozens of hit romance and drama films."
-    },
-    {
-      "title": "What's at stake as Trump and Xi meet for the fourth time this year?",
-      "url": "https://www.bbc.co.uk/news/articles/c6y80zv435k3o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-15T08:47:52.000Z",
-      "category": "World",
-      "source": "BBC News",
-      "summary": "Their relationship faces several hurdles as they prepare to meet for the fourth and final time this year."
-    },
-    {
-      "title": "Pay growth fails to outstrip price rises for first time in more than three years",
-      "url": "https://www.bbc.co.uk/news/articles/c65y150d1n3go?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-15T08:44:20.000Z",
-      "category": "Business",
-      "source": "BBC News",
-      "summary": "Growth in regular earnings slowed to 3.4% in the three months to October and was unchanged once the impact of inflation is taken into account."
-    },
-    {
-      "title": "Hope and anguish as Indian miners remain trapped since Sunday",
-      "url": "https://www.bbc.co.uk/news/articles/cm2klej1zw49o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-15T07:53:41.000Z",
-      "category": "World",
-      "source": "BBC News",
-      "summary": "More than 50 miners are trapped underground after a coal mine explosion in West Bengal state on Sunday."
-    },
-    {
-      "title": "I can do Christmas dinner for under £20 with yellow sticker deals - it's a huge saving",
-      "url": "https://www.bbc.co.uk/news/articles/cm174zrx7dweo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-15T00:55:35.000Z",
-      "category": "Business",
-      "source": "BBC News",
-      "summary": "As shoppers try to drive down the cost of a Christmas dinner, some are turning to discounted yellow sticker items."
-    },
-    {
-      "title": "Will the Nvidia scandal help rival chip makers?",
-      "url": "https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-15T00:03:13.000Z",
-      "category": "Business",
-      "source": "BBC News",
-      "summary": "With Nvidia's CEO caught in a scandal, can rival chip makers take a bite from its market share?"
-    },
-    {
-      "title": "UK must build more data centres to support AI, says ex-PM Blair",
-      "url": "https://www.bbc.co.uk/news/articles/cjkgk7zqvweqo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-14T15:57:56.000Z",
-      "category": "Technology",
-      "source": "BBC News",
-      "summary": "Ex-PM Tony Blair says AI without data centres is like the industrial revolution without coal."
-    },
-    {
-      "title": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
-      "url": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-14T12:53:07.000Z",
-      "category": "Technology",
-      "source": "BBC News",
-      "summary": "A Meta spokesperson says it resolved the issues \"as quickly as possible\" and apologised to users."
     }
   ]
 }
