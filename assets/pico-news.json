@@ -1,11 +1,67 @@
 {
-  "generatedAt": "2026-12-18T12:59:39.477Z",
+  "generatedAt": "2026-12-18T22:10:03.913Z",
   "sourceMethod": "Scheduled source-linked RSS headline feed. No full article retrieval. Verify the linked article for details.",
   "items": [
     {
-      "title": "German states back commission to assess possible AfD ban",
+      "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+      "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-18T21:45:15.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear."
+    },
+    {
+      "title": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
+      "url": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-18T21:18:24.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "Seven defendants are each jailed to between 20 and 38 years for starting fires that killed 138 people in 2024."
+    },
+    {
+      "title": "Rihanna says her 'spirit just fell out of my body' during shooting at her house",
+      "url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-18T20:23:54.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "In newly unsealed court testimony, the singer recounts dropping to the ground and crawling as bullets flew through her Beverly Hills property."
+    },
+    {
+      "title": "UN peacekeepers to phase out Lebanon withdrawal over next year",
+      "url": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-18T19:57:35.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "The United Nations Security Council has voted to adopt a resolution that allows the peacekeeping mission in Lebanon to continue to carry out some activities after the end of the force's mandate."
+    },
+    {
+      "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
+      "url": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-18T19:55:02.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd never met \"Jacky\"."
+    },
+    {
+      "title": "007 will return - James Bond game sequel revealed to be in the works",
+      "url": "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-18T18:08:57.000Z",
+      "category": "Technology",
+      "source": "BBC News",
+      "summary": "The studio's boss Hakan Abrak said the game will be a continuation of First Light in \"many ways\"."
+    },
+    {
+      "title": "We have never seen this many cyber-attacks. This is why they're happening",
+      "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-18T16:25:48.000Z",
+      "category": "Business",
+      "source": "BBC News",
+      "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike."
+    },
+    {
+      "title": "German states back commission to assess possible ban on far-right AfD",
       "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-18T12:44:35.000Z",
+      "publishedAt": "2026-12-18T15:51:58.000Z",
       "category": "World",
       "source": "BBC News",
       "summary": "Twelve of Germany's 16 states have backed the move to examine whether a ban on the AfD would be possible under the constitution."
@@ -13,10 +69,18 @@
     {
       "title": "Meta loses legal challenge against Ofcom's Online Safety Act fines",
       "url": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-18T12:26:05.000Z",
+      "publishedAt": "2026-12-18T15:20:54.000Z",
       "category": "Technology",
       "source": "BBC News",
       "summary": "Meta claims the regulator's ability to fine companies based on global revenue is \"disproportionate\"."
+    },
+    {
+      "title": "Justin Timberlake tells documentary he was abused as a toddler",
+      "url": "https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-18T12:49:23.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "A TV series about the pop star and actor says the abuse took place at a Baptist day care centre."
     },
     {
       "title": "Cartel of building firms overcharged for schools and hospitals, regulator says",
@@ -27,52 +91,12 @@
       "summary": "An illegal cartel in the construction industry rigged bids for public projects, the Competition and Markets Authority has found."
     },
     {
-      "title": "At least 14 migrants dead as dinghy hits rocks off Italian island",
-      "url": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-18T11:57:00.000Z",
-      "category": "World",
-      "source": "BBC News",
-      "summary": "Eight of them were women and six were children. A further 32 people were rescued, while several others remain missing."
-    },
-    {
-      "title": "We have never seen this many cyber-attacks. This is why they're happening",
-      "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-18T11:56:13.000Z",
-      "category": "Business",
-      "source": "BBC News",
-      "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike."
-    },
-    {
-      "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
-      "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-18T10:55:10.000Z",
-      "category": "World",
-      "source": "BBC News",
-      "summary": "Train services were temporarily suspended following the strikes but the extent of the damage is unclear."
-    },
-    {
-      "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
-      "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-18T10:44:25.000Z",
-      "category": "World",
-      "source": "BBC News",
-      "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\"."
-    },
-    {
-      "title": "Flood of console sales for GTA 6 drives up UK retail activity",
+      "title": "Huge demand for Grand Theft Auto VI drives up shop sales",
       "url": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-18T10:28:56.000Z",
       "category": "Business",
       "source": "BBC News",
       "summary": "Black Friday discounts also helped to boost demand, and sales volumes rose 0.3% in November from the previous month."
-    },
-    {
-      "title": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
-      "url": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-18T08:22:27.000Z",
-      "category": "World",
-      "source": "BBC News",
-      "summary": "The royal commission was set up after two gunmen killed 15 people at a Jewish festival last December."
     },
     {
       "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
@@ -83,28 +107,12 @@
       "summary": "The move is the third time the BoJ has lifted borrowing costs this year as it grapples with controlling inflation."
     },
     {
-      "title": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
-      "url": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-18T07:48:21.000Z",
-      "category": "World",
-      "source": "BBC News",
-      "summary": "Lawyers for the disgraced former Theranos CEO have alleged evidence \"central to Holmes' defence\" was \"suppressed\" by prosecutors."
-    },
-    {
       "title": "Anthropic unveils hundreds of potential biological AI discoveries",
       "url": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-18T07:06:04.000Z",
       "category": "Technology",
       "source": "BBC News",
       "summary": "The tech giant is offering scientists up to $100m in grants to investigate its findings."
-    },
-    {
-      "title": "Luigi Mangione faces up to life in prison at Friday sentencing",
-      "url": "https://www.bbc.co.uk/news/articles/cm3eglnlvn8po?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-18T03:13:59.000Z",
-      "category": "World",
-      "source": "BBC News",
-      "summary": "The sentencing will close one chapter of a legal saga that has dominated US headlines for two years."
     },
     {
       "title": "Crypto thefts soar past $9bn to new high, researchers say",
@@ -137,14 +145,6 @@
       "category": "Business",
       "source": "BBC News",
       "summary": "What the evidence tell us about how best to tackle it - including a potential role for behavioural science."
-    },
-    {
-      "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
-      "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-17T23:22:33.000Z",
-      "category": "Technology",
-      "source": "BBC News",
-      "summary": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\""
     }
   ]
 }
