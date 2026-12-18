@@ -1,38 +1,126 @@
 {
-  "generatedAt": "2026-12-18T05:37:10.523Z",
+  "generatedAt": "2026-12-18T12:59:39.477Z",
   "sourceMethod": "Scheduled source-linked RSS headline feed. No full article retrieval. Verify the linked article for details.",
   "items": [
     {
+      "title": "German states back commission to assess possible AfD ban",
+      "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-18T12:44:35.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "Twelve of Germany's 16 states have backed the move to examine whether a ban on the AfD would be possible under the constitution."
+    },
+    {
+      "title": "Meta loses legal challenge against Ofcom's Online Safety Act fines",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-18T12:26:05.000Z",
+      "category": "Technology",
+      "source": "BBC News",
+      "summary": "Meta claims the regulator's ability to fine companies based on global revenue is \"disproportionate\"."
+    },
+    {
+      "title": "Cartel of building firms overcharged for schools and hospitals, regulator says",
+      "url": "https://www.bbc.co.uk/news/articles/c9n70004py6ko?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-18T12:20:42.000Z",
+      "category": "Business",
+      "source": "BBC News",
+      "summary": "An illegal cartel in the construction industry rigged bids for public projects, the Competition and Markets Authority has found."
+    },
+    {
+      "title": "At least 14 migrants dead as dinghy hits rocks off Italian island",
+      "url": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-18T11:57:00.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "Eight of them were women and six were children. A further 32 people were rescued, while several others remain missing."
+    },
+    {
+      "title": "We have never seen this many cyber-attacks. This is why they're happening",
+      "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-18T11:56:13.000Z",
+      "category": "Business",
+      "source": "BBC News",
+      "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike."
+    },
+    {
+      "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+      "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-18T10:55:10.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "Train services were temporarily suspended following the strikes but the extent of the damage is unclear."
+    },
+    {
+      "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
+      "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-18T10:44:25.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\"."
+    },
+    {
+      "title": "Flood of console sales for GTA 6 drives up UK retail activity",
+      "url": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-18T10:28:56.000Z",
+      "category": "Business",
+      "source": "BBC News",
+      "summary": "Black Friday discounts also helped to boost demand, and sales volumes rose 0.3% in November from the previous month."
+    },
+    {
+      "title": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
+      "url": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-18T08:22:27.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "The royal commission was set up after two gunmen killed 15 people at a Jewish festival last December."
+    },
+    {
+      "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
+      "url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-18T08:12:12.000Z",
+      "category": "Business",
+      "source": "BBC News",
+      "summary": "The move is the third time the BoJ has lifted borrowing costs this year as it grapples with controlling inflation."
+    },
+    {
+      "title": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
+      "url": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-18T07:48:21.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "Lawyers for the disgraced former Theranos CEO have alleged evidence \"central to Holmes' defence\" was \"suppressed\" by prosecutors."
+    },
+    {
       "title": "Anthropic unveils hundreds of potential biological AI discoveries",
       "url": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-18T03:17:44.000Z",
+      "publishedAt": "2026-12-18T07:06:04.000Z",
       "category": "Technology",
       "source": "BBC News",
       "summary": "The tech giant is offering scientists up to $100m in grants to investigate its findings."
     },
     {
+      "title": "Luigi Mangione faces up to life in prison at Friday sentencing",
+      "url": "https://www.bbc.co.uk/news/articles/cm3eglnlvn8po?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-18T03:13:59.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "The sentencing will close one chapter of a legal saga that has dominated US headlines for two years."
+    },
+    {
       "title": "Crypto thefts soar past $9bn to new high, researchers say",
       "url": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-18T02:13:28.000Z",
-      "category": "Business",
+      "category": "Technology",
       "source": "BBC News",
       "summary": "A large part was linked to an unprecedented $6.3bn heist on the Binance exchange."
     },
     {
-      "title": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
-      "url": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-18T02:02:10.000Z",
-      "category": "World",
+      "title": "Can the Avengers assemble more job opportunities in the UK's film industry?",
+      "url": "https://www.bbc.co.uk/news/articles/c6vg2y7zye99o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-18T00:42:47.000Z",
+      "category": "Business",
       "source": "BBC News",
-      "summary": "The new civilian force would help govern Gaza under a plan for the transfer of rule from Hamas."
-    },
-    {
-      "title": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
-      "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-18T00:32:48.000Z",
-      "category": "World",
-      "source": "BBC News",
-      "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike."
+      "summary": "There are hopes this year's blockbuster productions could mean more jobs in film for young people."
     },
     {
       "title": "Amazon versus Walmart – the race for faster delivery",
@@ -51,84 +139,12 @@
       "summary": "What the evidence tell us about how best to tackle it - including a potential role for behavioural science."
     },
     {
-      "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
-      "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-17T23:57:19.000Z",
-      "category": "World",
-      "source": "BBC News",
-      "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\"."
-    },
-    {
-      "title": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
+      "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
       "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-17T23:22:33.000Z",
-      "category": "World",
+      "category": "Technology",
       "source": "BBC News",
       "summary": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\""
-    },
-    {
-      "title": "Police sent to HQ of Spain's far-right Vox party in EU fraud inquiry",
-      "url": "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-17T22:13:02.000Z",
-      "category": "World",
-      "source": "BBC News",
-      "summary": "It comes as Vox continues talks on forming a potential coalition government as a junior partner."
-    },
-    {
-      "title": "House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details",
-      "url": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-17T20:47:12.000Z",
-      "category": "Business",
-      "source": "BBC News",
-      "summary": "The PM says he is confident he can address concerns raised by Buckingham Palace about plans to replace the Lords with an indirectly elected senate."
-    },
-    {
-      "title": "Housing, health and welfare: BBC reporters on what PM's plan means for you",
-      "url": "https://www.bbc.co.uk/news/articles/cmp866zy9ydjo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-17T17:26:57.000Z",
-      "category": "Business",
-      "source": "BBC News",
-      "summary": "Our correspondents break down some of the key announcements made in Burnham’s wide-ranging plan for the UK."
-    },
-    {
-      "title": "Five countries first to receive cash from UN loss and damage climate fund",
-      "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-17T16:38:34.000Z",
-      "category": "World",
-      "source": "BBC News",
-      "summary": "Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu are selected from among 119 countries by a UN fund."
-    },
-    {
-      "title": "Interest rates held at 4% in knife-edge vote but February rise possible",
-      "url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-17T15:34:08.000Z",
-      "category": "Business",
-      "source": "BBC News",
-      "summary": "The decision to hold was a surprise, as many analysts had predicted a rate rise to try to curb rising prices."
-    },
-    {
-      "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
-      "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-17T14:03:48.000Z",
-      "category": "Technology",
-      "source": "BBC News",
-      "summary": "The social media platform said it strongly disagreed with the decision and would be appealing."
-    },
-    {
-      "title": "England's esports team crowned champions of Europe",
-      "url": "https://www.bbc.co.uk/news/articles/c65y110zw4xwo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-17T13:05:17.000Z",
-      "category": "Technology",
-      "source": "BBC News",
-      "summary": "It is the first individual title in six years for Donovan \"Tekkz\" Hunt, one of the biggest names in gaming."
-    },
-    {
-      "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
-      "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-17T11:20:14.000Z",
-      "category": "World",
-      "source": "BBC News",
-      "summary": "The Senate impeachment court convicts the 48-year-old of unexplained wealth."
     }
   ]
 }
