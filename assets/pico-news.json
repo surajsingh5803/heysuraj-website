@@ -1,7 +1,23 @@
 {
-  "generatedAt": "2026-12-19T05:26:56.460Z",
+  "generatedAt": "2026-12-19T12:29:48.677Z",
   "sourceMethod": "Scheduled source-linked RSS headline feed. No full article retrieval. Verify the linked article for details.",
   "items": [
+    {
+      "title": "Dune apologises for costume designer's comments after China premiere cancelled",
+      "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-19T11:55:10.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "Cinemas in several Chinese cities have also pulled advance screenings."
+    },
+    {
+      "title": "US says thousands of Somali refugees could be deported",
+      "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-19T07:27:23.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US."
+    },
     {
       "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
       "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
@@ -11,12 +27,12 @@
       "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear."
     },
     {
-      "title": "Release of new Epstein files face uncertain path even with new law, legal experts say",
-      "url": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-19T03:33:24.000Z",
+      "title": "Fiji extends state of disaster as El Niño fuels severe drought",
+      "url": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-19T04:47:47.000Z",
       "category": "World",
       "source": "BBC News",
-      "summary": "The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case."
+      "summary": "Water supplies are also under threat, with more than 65% of the country's monitored sources at critical levels."
     },
     {
       "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
@@ -27,7 +43,7 @@
       "summary": "The newly unsealed court records also detail the suspect's possible motive and evidence from authorities alleging she used ChatGPT to plan the attack."
     },
     {
-      "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+      "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's removal",
       "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-19T00:12:39.000Z",
       "category": "World",
@@ -41,22 +57,6 @@
       "category": "World",
       "source": "BBC News",
       "summary": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing."
-    },
-    {
-      "title": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
-      "url": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-18T21:18:24.000Z",
-      "category": "World",
-      "source": "BBC News",
-      "summary": "Seven defendants are each jailed to between 20 and 38 years for starting fires that killed 138 people in 2024."
-    },
-    {
-      "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
-      "url": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-18T19:55:02.000Z",
-      "category": "World",
-      "source": "BBC News",
-      "summary": "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd never met \"Jacky\"."
     },
     {
       "title": "007 will return - James Bond game sequel revealed to be in the works",
