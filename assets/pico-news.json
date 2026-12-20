@@ -1,7 +1,39 @@
 {
-  "generatedAt": "2026-12-19T21:28:26.337Z",
+  "generatedAt": "2026-12-20T05:17:11.010Z",
   "sourceMethod": "Scheduled source-linked RSS headline feed. No full article retrieval. Verify the linked article for details.",
   "items": [
+    {
+      "title": "Serbia seeks international help to investigate factory explosion",
+      "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-20T02:00:53.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies."
+    },
+    {
+      "title": "I asked an AI bot to make my phone calls. Here's what happened",
+      "url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-20T00:40:33.000Z",
+      "category": "Technology",
+      "source": "BBC News",
+      "summary": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning."
+    },
+    {
+      "title": "Police officers injured as Israel anti-government protests turn violent",
+      "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-20T00:05:23.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu."
+    },
+    {
+      "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
+      "url": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-19T23:05:29.000Z",
+      "category": "Technology",
+      "source": "BBC News",
+      "summary": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures."
+    },
     {
       "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
       "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
@@ -35,28 +67,12 @@
       "summary": "Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences."
     },
     {
-      "title": "Dune distributor apologises for costume designer's comments after China premiere cancelled",
-      "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-19T12:37:58.000Z",
-      "category": "World",
-      "source": "BBC News",
-      "summary": "Cinemas in several Chinese cities have also pulled advance screenings."
-    },
-    {
       "title": "US says thousands of Somali refugees could be deported",
       "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-19T07:27:23.000Z",
       "category": "World",
       "source": "BBC News",
       "summary": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US."
-    },
-    {
-      "title": "Fiji extends state of disaster as El Niño fuels severe drought",
-      "url": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-19T04:47:47.000Z",
-      "category": "World",
-      "source": "BBC News",
-      "summary": "Water supplies are also under threat, with more than 65% of the country's monitored sources at critical levels."
     },
     {
       "title": "007 will return - James Bond game sequel revealed to be in the works",
@@ -129,22 +145,6 @@
       "category": "Business",
       "source": "BBC News",
       "summary": "There are hopes this year's blockbuster productions could mean more jobs in film for young people."
-    },
-    {
-      "title": "Amazon versus Walmart – the race for faster delivery",
-      "url": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-18T00:02:50.000Z",
-      "category": "Business",
-      "source": "BBC News",
-      "summary": "The two retail giants are investing billions of dollars in speeding up delivery. Who will win?"
-    },
-    {
-      "title": "Why some cyclists run red lights - and what could stop them",
-      "url": "https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-18T00:01:55.000Z",
-      "category": "Business",
-      "source": "BBC News",
-      "summary": "What the evidence tell us about how best to tackle it - including a potential role for behavioural science."
     }
   ]
 }
