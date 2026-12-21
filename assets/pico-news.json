@@ -1,46 +1,70 @@
 {
-  "generatedAt": "2026-12-21T05:53:43.645Z",
+  "generatedAt": "2026-12-21T15:46:17.090Z",
   "sourceMethod": "Scheduled source-linked RSS headline feed. No full article retrieval. Verify the linked article for details.",
   "items": [
     {
-      "title": "Thai police launch trafficking probe as 240 foreigners found on islands",
-      "url": "https://www.bbc.co.uk/news/articles/ck9qqgn3gy10o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-21T04:56:57.000Z",
+      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+      "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-21T14:53:39.000Z",
       "category": "World",
       "source": "BBC News",
-      "summary": "The foreigners paid smugglers to go to Malaysia but were taken to a Thai camp instead, police say."
+      "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals."
     },
     {
-      "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-      "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-21T03:20:39.000Z",
+      "title": "China vows measures against US laws to restrict AI chip exports",
+      "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-21T14:30:59.000Z",
       "category": "World",
       "source": "BBC News",
-      "summary": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades."
+      "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China."
     },
     {
-      "title": "Stanford student charged with rape is back in class - many on campus want to know why",
+      "title": "Four Seasons singer Frankie Valli dies aged 92",
+      "url": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-21T13:26:08.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "The American singer rose to fame in the 60s and 70s and was known for hits such as Oh What a Night and Can't Take My Eyes Off You."
+    },
+    {
+      "title": "European investigators to help Serbia establish cause of deadly explosion",
+      "url": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-21T13:08:30.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "A team from Eurojust will help local prosecutors compare suspected sabotage and drone attacks from elsewhere in Europe."
+    },
+    {
+      "title": "South East Water shareholders exploring possible sale",
+      "url": "https://www.bbc.co.uk/news/articles/c5j99l1rz8zmo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-21T10:50:14.000Z",
+      "category": "Business",
+      "source": "BBC News",
+      "summary": "South East Water says shareholders are exploring options and \"discussions are at an early stage\"."
+    },
+    {
+      "title": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
+      "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-21T09:41:29.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "Services across the bridge have been suspended as officials inspect the structure for damage."
+    },
+    {
+      "title": "Controversial park homes fee could be scrapped",
+      "url": "https://www.bbc.co.uk/news/articles/c6lymmylrm8mo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-21T05:59:06.000Z",
+      "category": "Business",
+      "source": "BBC News",
+      "summary": "It follows the government's review of the 10% sales fee arrangement in the park homes sector."
+    },
+    {
+      "title": "Many at Stanford want to know why a student charged with rape returned to class",
       "url": "https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-21T02:48:47.000Z",
       "category": "World",
       "source": "BBC News",
       "summary": "It comes after a case at another elite US university, Cornell, went viral and reignited a nationwide conversation about campus sexual assault."
-    },
-    {
-      "title": "Toddler at centre of one of Australia's biggest cold cases is dead, coroner rules",
-      "url": "https://www.bbc.co.uk/news/articles/cmd99d7pvz74o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-21T02:10:32.000Z",
-      "category": "World",
-      "source": "BBC News",
-      "summary": "William Tyrrell, whose body has never been found, vanished while playing with his sister and foster mum in 2014."
-    },
-    {
-      "title": "US braces for storm that could bring Christmas travel disruption",
-      "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-21T02:09:25.000Z",
-      "category": "World",
-      "source": "BBC News",
-      "summary": "Rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas."
     },
     {
       "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
@@ -59,20 +83,12 @@
       "summary": "Some think the new administration will be good for the economy, but others say it is too right wing."
     },
     {
-      "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
-      "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-20T22:19:15.000Z",
+      "title": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
+      "url": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-21T00:12:22.000Z",
       "category": "World",
       "source": "BBC News",
-      "summary": "Services across the bridge have been suspended as officials inspect the structure for damage."
-    },
-    {
-      "title": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
-      "url": "https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-20T21:06:14.000Z",
-      "category": "World",
-      "source": "BBC News",
-      "summary": "The Sun on Sunday reports the two diplomats fled the UK after allegations of rape from two women in London."
+      "summary": "As drones ferry heroin across the border from Pakistan, families in India's Punjab are losing their children to drug overdose."
     },
     {
       "title": "'Dunesday' helps smash US box office record with $465m weekend",
@@ -83,18 +99,10 @@
       "summary": "Avengers: Doomsday and Dune: Part Three joins forces to drive a massive weekend in the US and Canada cinema ticket sales, despite the Disney movie's poor reviews."
     },
     {
-      "title": "Iran bans sale of GTA 6 over violence and nudity",
-      "url": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-20T09:37:08.000Z",
-      "category": "Business",
-      "source": "BBC News",
-      "summary": "The country's gaming regulator says it also features \"unconventional relationships\" unsuitable for children."
-    },
-    {
       "title": "I asked an AI bot to make my phone calls. Here's what happened",
       "url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-20T00:40:33.000Z",
-      "category": "Business",
+      "category": "Technology",
       "source": "BBC News",
       "summary": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning."
     },
@@ -129,22 +137,6 @@
       "category": "Technology",
       "source": "BBC News",
       "summary": "Meta claims the regulator's ability to fine companies based on global revenue is \"disproportionate\"."
-    },
-    {
-      "title": "Cartel of building firms overcharged for schools and hospitals, regulator says",
-      "url": "https://www.bbc.co.uk/news/articles/c9n70004py6ko?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-18T12:20:42.000Z",
-      "category": "Business",
-      "source": "BBC News",
-      "summary": "An illegal cartel in the construction industry rigged bids for public projects, the Competition and Markets Authority has found."
-    },
-    {
-      "title": "Huge demand for Grand Theft Auto VI drives up shop sales",
-      "url": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-18T10:28:56.000Z",
-      "category": "Business",
-      "source": "BBC News",
-      "summary": "Black Friday discounts also helped to boost demand, and sales volumes rose 0.3% in November from the previous month."
     }
   ]
 }
