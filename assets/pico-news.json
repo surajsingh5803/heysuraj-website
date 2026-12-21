@@ -1,62 +1,94 @@
 {
-  "generatedAt": "2026-12-20T21:45:18.958Z",
+  "generatedAt": "2026-12-21T05:53:43.645Z",
   "sourceMethod": "Scheduled source-linked RSS headline feed. No full article retrieval. Verify the linked article for details.",
   "items": [
     {
+      "title": "Thai police launch trafficking probe as 240 foreigners found on islands",
+      "url": "https://www.bbc.co.uk/news/articles/ck9qqgn3gy10o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-21T04:56:57.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "The foreigners paid smugglers to go to Malaysia but were taken to a Thai camp instead, police say."
+    },
+    {
       "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
       "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-20T17:57:08.000Z",
+      "publishedAt": "2026-12-21T03:20:39.000Z",
       "category": "World",
       "source": "BBC News",
       "summary": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades."
     },
     {
+      "title": "Stanford student charged with rape is back in class - many on campus want to know why",
+      "url": "https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-21T02:48:47.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "It comes after a case at another elite US university, Cornell, went viral and reignited a nationwide conversation about campus sexual assault."
+    },
+    {
+      "title": "Toddler at centre of one of Australia's biggest cold cases is dead, coroner rules",
+      "url": "https://www.bbc.co.uk/news/articles/cmd99d7pvz74o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-21T02:10:32.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "William Tyrrell, whose body has never been found, vanished while playing with his sister and foster mum in 2014."
+    },
+    {
+      "title": "US braces for storm that could bring Christmas travel disruption",
+      "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-21T02:09:25.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "Rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas."
+    },
+    {
+      "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
+      "url": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-21T00:43:14.000Z",
+      "category": "Business",
+      "source": "BBC News",
+      "summary": "From keeping labels intact to avoiding online scammers, experts share their tips."
+    },
+    {
+      "title": "We're optimistic about the new Spanish government",
+      "url": "https://www.bbc.co.uk/news/articles/c607441zejvjo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-21T00:27:51.000Z",
+      "category": "Business",
+      "source": "BBC News",
+      "summary": "Some think the new administration will be good for the economy, but others say it is too right wing."
+    },
+    {
       "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
       "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-20T15:50:30.000Z",
+      "publishedAt": "2026-12-20T22:19:15.000Z",
       "category": "World",
       "source": "BBC News",
       "summary": "Services across the bridge have been suspended as officials inspect the structure for damage."
     },
     {
-      "title": "Maldives says it has documents showing historic claim to Chagos Islands",
-      "url": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-20T13:11:23.000Z",
+      "title": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
+      "url": "https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-20T21:06:14.000Z",
       "category": "World",
       "source": "BBC News",
-      "summary": "Its government releases documents dating back to the 16th Century it says support the historic claim."
+      "summary": "The Sun on Sunday reports the two diplomats fled the UK after allegations of rape from two women in London."
     },
     {
-      "title": "Jordan executes three men over deadly church shooting",
-      "url": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-20T11:32:25.000Z",
-      "category": "World",
+      "title": "'Dunesday' helps smash US box office record with $465m weekend",
+      "url": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-20T20:05:13.000Z",
+      "category": "Business",
       "source": "BBC News",
-      "summary": "They were executed alongside six others in what is the country's biggest mass execution in nearly a decade."
-    },
-    {
-      "title": "Israeli PM Eisenkot says government 'will not surrender' after protests turn violent",
-      "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-20T11:14:22.000Z",
-      "category": "World",
-      "source": "BBC News",
-      "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu."
+      "summary": "Avengers: Doomsday and Dune: Part Three joins forces to drive a massive weekend in the US and Canada cinema ticket sales, despite the Disney movie's poor reviews."
     },
     {
       "title": "Iran bans sale of GTA 6 over violence and nudity",
       "url": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-20T09:37:08.000Z",
-      "category": "World",
+      "category": "Business",
       "source": "BBC News",
       "summary": "The country's gaming regulator says it also features \"unconventional relationships\" unsuitable for children."
-    },
-    {
-      "title": "Serbia seeks international help to investigate factory explosion",
-      "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-20T02:00:53.000Z",
-      "category": "World",
-      "source": "BBC News",
-      "summary": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies."
     },
     {
       "title": "I asked an AI bot to make my phone calls. Here's what happened",
@@ -86,7 +118,7 @@
       "title": "We have never seen this many cyber-attacks. This is why they're happening",
       "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-18T16:25:48.000Z",
-      "category": "Business",
+      "category": "Technology",
       "source": "BBC News",
       "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike."
     },
@@ -113,38 +145,6 @@
       "category": "Business",
       "source": "BBC News",
       "summary": "Black Friday discounts also helped to boost demand, and sales volumes rose 0.3% in November from the previous month."
-    },
-    {
-      "title": "Anthropic unveils hundreds of potential biological AI discoveries",
-      "url": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-18T07:06:04.000Z",
-      "category": "Technology",
-      "source": "BBC News",
-      "summary": "The tech giant is offering scientists up to $100m in grants to investigate its findings."
-    },
-    {
-      "title": "Crypto thefts soar past $9bn to new high, researchers say",
-      "url": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-18T02:13:28.000Z",
-      "category": "Technology",
-      "source": "BBC News",
-      "summary": "A large part was linked to an unprecedented $6.3bn heist on the Binance exchange."
-    },
-    {
-      "title": "Amazon versus Walmart – the race for faster delivery",
-      "url": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-18T00:02:50.000Z",
-      "category": "Business",
-      "source": "BBC News",
-      "summary": "The two retail giants are investing billions of dollars in speeding up delivery. Who will win?"
-    },
-    {
-      "title": "Why some cyclists run red lights - and what could stop them",
-      "url": "https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-18T00:01:55.000Z",
-      "category": "Business",
-      "source": "BBC News",
-      "summary": "What the evidence tell us about how best to tackle it - including a potential role for behavioural science."
     }
   ]
 }
