@@ -1,70 +1,86 @@
 {
-  "generatedAt": "2026-12-21T15:46:17.090Z",
+  "generatedAt": "2026-12-22T00:47:48.848Z",
   "sourceMethod": "Scheduled source-linked RSS headline feed. No full article retrieval. Verify the linked article for details.",
   "items": [
     {
+      "title": "'They could end up being your boss': The risks and rewards of workplace romances",
+      "url": "https://www.bbc.co.uk/news/articles/cqlymmdy7djko?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-22T00:01:13.000Z",
+      "category": "Business",
+      "source": "BBC News",
+      "summary": "Many relationships start at work, despite there being a host of emotional and professional risks."
+    },
+    {
+      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-21T22:52:24.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology."
+    },
+    {
       "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
       "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-21T14:53:39.000Z",
-      "category": "World",
+      "publishedAt": "2026-12-21T22:46:57.000Z",
+      "category": "Business",
       "source": "BBC News",
       "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals."
     },
     {
+      "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+      "url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-21T22:44:35.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building."
+    },
+    {
+      "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
+      "url": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-21T20:46:23.000Z",
+      "category": "Business",
+      "source": "BBC News",
+      "summary": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than they fix."
+    },
+    {
+      "title": "Two polar bears killed in Iceland after rare sighting in country",
+      "url": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-21T18:58:37.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "The animals, thought to be mother and cub, were shot as they were \"unpredictable predators\", police said."
+    },
+    {
+      "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
+      "url": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-21T18:35:49.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "Zaporizhzhia is closer to the front line than any other major Ukrainian city, and has recently seen a sharp increase in deadly attacks."
+    },
+    {
+      "title": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
+      "url": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-21T17:59:27.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "Greece's culture minister says the discovery is \"one of the most beautiful\" mosaics from the Classical era."
+    },
+    {
+      "title": "Greenland's PM says plan made in case he was seized by US",
+      "url": "https://www.bbc.co.uk/news/articles/c6reed4zxn88o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-21T16:47:35.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "Jens-Frederik Nielsen says a plan was put in place after the US capture of Venezuela's leader raised fears of a similar operation."
+    },
+    {
       "title": "China vows measures against US laws to restrict AI chip exports",
       "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-21T14:30:59.000Z",
-      "category": "World",
+      "publishedAt": "2026-12-21T15:54:41.000Z",
+      "category": "Technology",
       "source": "BBC News",
       "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China."
-    },
-    {
-      "title": "Four Seasons singer Frankie Valli dies aged 92",
-      "url": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-21T13:26:08.000Z",
-      "category": "World",
-      "source": "BBC News",
-      "summary": "The American singer rose to fame in the 60s and 70s and was known for hits such as Oh What a Night and Can't Take My Eyes Off You."
-    },
-    {
-      "title": "European investigators to help Serbia establish cause of deadly explosion",
-      "url": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-21T13:08:30.000Z",
-      "category": "World",
-      "source": "BBC News",
-      "summary": "A team from Eurojust will help local prosecutors compare suspected sabotage and drone attacks from elsewhere in Europe."
-    },
-    {
-      "title": "South East Water shareholders exploring possible sale",
-      "url": "https://www.bbc.co.uk/news/articles/c5j99l1rz8zmo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-21T10:50:14.000Z",
-      "category": "Business",
-      "source": "BBC News",
-      "summary": "South East Water says shareholders are exploring options and \"discussions are at an early stage\"."
-    },
-    {
-      "title": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
-      "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-21T09:41:29.000Z",
-      "category": "World",
-      "source": "BBC News",
-      "summary": "Services across the bridge have been suspended as officials inspect the structure for damage."
-    },
-    {
-      "title": "Controversial park homes fee could be scrapped",
-      "url": "https://www.bbc.co.uk/news/articles/c6lymmylrm8mo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-21T05:59:06.000Z",
-      "category": "Business",
-      "source": "BBC News",
-      "summary": "It follows the government's review of the 10% sales fee arrangement in the park homes sector."
-    },
-    {
-      "title": "Many at Stanford want to know why a student charged with rape returned to class",
-      "url": "https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-21T02:48:47.000Z",
-      "category": "World",
-      "source": "BBC News",
-      "summary": "It comes after a case at another elite US university, Cornell, went viral and reignited a nationwide conversation about campus sexual assault."
     },
     {
       "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
@@ -129,14 +145,6 @@
       "category": "Technology",
       "source": "BBC News",
       "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike."
-    },
-    {
-      "title": "Meta loses legal challenge against Ofcom's Online Safety Act fines",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-18T15:20:54.000Z",
-      "category": "Technology",
-      "source": "BBC News",
-      "summary": "Meta claims the regulator's ability to fine companies based on global revenue is \"disproportionate\"."
     }
   ]
 }
