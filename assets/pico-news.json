@@ -1,19 +1,67 @@
 {
-  "generatedAt": "2026-12-22T14:20:05.603Z",
+  "generatedAt": "2026-12-22T23:18:00.710Z",
   "sourceMethod": "Scheduled source-linked RSS headline feed. No full article retrieval. Verify the linked article for details.",
   "items": [
     {
-      "title": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
-      "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-22T14:07:48.000Z",
+      "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+      "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-22T21:32:03.000Z",
       "category": "World",
       "source": "BBC News",
-      "summary": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump."
+      "summary": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile."
+    },
+    {
+      "title": "Trump confirms deal to sell historic building near White House to his library foundation",
+      "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-22T21:08:21.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law."
+    },
+    {
+      "title": "SpaceX makes historic double catch of Starship rocket",
+      "url": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-22T20:13:34.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered."
+    },
+    {
+      "title": "What we know about Ukraine's new ballistic missile",
+      "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-22T20:04:03.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time."
+    },
+    {
+      "title": "Six members of Maradona's medical team guilty of contributing to his death",
+      "url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-22T17:58:06.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "Maradona died while recovering at home from brain surgery to remove a blood clot."
+    },
+    {
+      "title": "Major Xbox outage resolved after gamers were unable to log in and play games",
+      "url": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-22T17:21:29.000Z",
+      "category": "Technology",
+      "source": "BBC News",
+      "summary": "Xbox said it was investigating and \"working to get things back to normal as soon as possible\"."
+    },
+    {
+      "title": "Festive 1p supermarket veg sale causes farmer fury",
+      "url": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-22T15:02:11.000Z",
+      "category": "Business",
+      "source": "BBC News",
+      "summary": "Farmers are angry store vegetable bags are being sold for 1p while they struggle with rising costs."
     },
     {
       "title": "China and EU criticise US move to restrict AI chip exports",
       "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-22T14:04:29.000Z",
+      "publishedAt": "2026-12-22T14:38:28.000Z",
       "category": "World",
       "source": "BBC News",
       "summary": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws."
@@ -27,26 +75,10 @@
       "summary": "Serbian authorities have not ruled out sabotage, and the Kremlin says accusations of Russian involvement are \"baseless\"."
     },
     {
-      "title": "Iran blames US for deadly drone strike in Iraq",
-      "url": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-22T12:47:13.000Z",
-      "category": "World",
-      "source": "BBC News",
-      "summary": "The US has not yet commented on the accusation that it struck a car in southern Iraq on Monday, killing three Iranians and an Iraqi."
-    },
-    {
-      "title": "Major Xbox outage stops some gamers from logging in and playing games",
-      "url": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-22T12:44:31.000Z",
-      "category": "World",
-      "source": "BBC News",
-      "summary": "Xbox said it was investigating and \"working to get things back to normal as soon as possible\"."
-    },
-    {
-      "title": "US Federal Trade Commission sues Roblox and its CEO for 'empty promises' over child safety claims",
+      "title": "Roblox sued for 'empty promises' over child safety",
       "url": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-22T11:56:42.000Z",
-      "category": "World",
+      "category": "Business",
       "source": "BBC News",
       "summary": "The US federal agency is accusing the gaming platform of prioritising revenue over child safety."
     },
@@ -75,18 +107,10 @@
       "summary": "BBC Radio 4's Scam Secrets listener Em Chikan tells how she put advice she heard on the podcast into action."
     },
     {
-      "title": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
-      "url": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-22T06:00:17.000Z",
-      "category": "World",
-      "source": "BBC News",
-      "summary": "Rights groups say Iran has intensified its use of torture against detainees since the January crackdown."
-    },
-    {
       "title": "US passes bill to ban prediction market bets on death and war",
       "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-22T02:55:57.000Z",
-      "category": "Business",
+      "category": "Technology",
       "source": "BBC News",
       "summary": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets."
     },
@@ -121,14 +145,6 @@
       "category": "Technology",
       "source": "BBC News",
       "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China."
-    },
-    {
-      "title": "I asked an AI bot to make my phone calls. Here's what happened",
-      "url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-20T00:40:33.000Z",
-      "category": "Technology",
-      "source": "BBC News",
-      "summary": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning."
     }
   ]
 }
