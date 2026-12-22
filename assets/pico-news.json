@@ -1,7 +1,95 @@
 {
-  "generatedAt": "2026-12-22T00:47:48.848Z",
+  "generatedAt": "2026-12-22T14:20:05.603Z",
   "sourceMethod": "Scheduled source-linked RSS headline feed. No full article retrieval. Verify the linked article for details.",
   "items": [
+    {
+      "title": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
+      "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-22T14:07:48.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump."
+    },
+    {
+      "title": "China and EU criticise US move to restrict AI chip exports",
+      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-22T14:04:29.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws."
+    },
+    {
+      "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
+      "url": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-22T12:57:35.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "Serbian authorities have not ruled out sabotage, and the Kremlin says accusations of Russian involvement are \"baseless\"."
+    },
+    {
+      "title": "Iran blames US for deadly drone strike in Iraq",
+      "url": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-22T12:47:13.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "The US has not yet commented on the accusation that it struck a car in southern Iraq on Monday, killing three Iranians and an Iraqi."
+    },
+    {
+      "title": "Major Xbox outage stops some gamers from logging in and playing games",
+      "url": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-22T12:44:31.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "Xbox said it was investigating and \"working to get things back to normal as soon as possible\"."
+    },
+    {
+      "title": "US Federal Trade Commission sues Roblox and its CEO for 'empty promises' over child safety claims",
+      "url": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-22T11:56:42.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "The US federal agency is accusing the gaming platform of prioritising revenue over child safety."
+    },
+    {
+      "title": "UK government borrows less than expected in November",
+      "url": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-22T10:32:49.000Z",
+      "category": "Business",
+      "source": "BBC News",
+      "summary": "Official data show the government borrowed £8.7bn last month, while economic growth has been revised down."
+    },
+    {
+      "title": "HMRC denies 'covering up' hack stealing 8.5 million people's data",
+      "url": "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-22T10:12:07.000Z",
+      "category": "Business",
+      "source": "BBC News",
+      "summary": "Reform UK MP Robert Jenrick has demanded HMRC publicly explain “why they chose to hide it from the public”."
+    },
+    {
+      "title": "'I even got into his van': How I spotted the signs of a scam before handing over any cash",
+      "url": "https://www.bbc.co.uk/news/articles/c8n500k4694wo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-22T07:28:17.000Z",
+      "category": "Business",
+      "source": "BBC News",
+      "summary": "BBC Radio 4's Scam Secrets listener Em Chikan tells how she put advice she heard on the podcast into action."
+    },
+    {
+      "title": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
+      "url": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-22T06:00:17.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "Rights groups say Iran has intensified its use of torture against detainees since the January crackdown."
+    },
+    {
+      "title": "US passes bill to ban prediction market bets on death and war",
+      "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-22T02:55:57.000Z",
+      "category": "Business",
+      "source": "BBC News",
+      "summary": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets."
+    },
     {
       "title": "'They could end up being your boss': The risks and rewards of workplace romances",
       "url": "https://www.bbc.co.uk/news/articles/cqlymmdy7djko?at_medium=RSS&at_campaign=rss",
@@ -11,68 +99,20 @@
       "summary": "Many relationships start at work, despite there being a host of emotional and professional risks."
     },
     {
-      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-21T22:52:24.000Z",
-      "category": "World",
-      "source": "BBC News",
-      "summary": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology."
-    },
-    {
       "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
       "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-21T22:46:57.000Z",
-      "category": "Business",
+      "category": "Technology",
       "source": "BBC News",
       "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals."
-    },
-    {
-      "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
-      "url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-21T22:44:35.000Z",
-      "category": "World",
-      "source": "BBC News",
-      "summary": "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building."
     },
     {
       "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
       "url": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-21T20:46:23.000Z",
-      "category": "Business",
+      "category": "Technology",
       "source": "BBC News",
       "summary": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than they fix."
-    },
-    {
-      "title": "Two polar bears killed in Iceland after rare sighting in country",
-      "url": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-21T18:58:37.000Z",
-      "category": "World",
-      "source": "BBC News",
-      "summary": "The animals, thought to be mother and cub, were shot as they were \"unpredictable predators\", police said."
-    },
-    {
-      "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
-      "url": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-21T18:35:49.000Z",
-      "category": "World",
-      "source": "BBC News",
-      "summary": "Zaporizhzhia is closer to the front line than any other major Ukrainian city, and has recently seen a sharp increase in deadly attacks."
-    },
-    {
-      "title": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
-      "url": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-21T17:59:27.000Z",
-      "category": "World",
-      "source": "BBC News",
-      "summary": "Greece's culture minister says the discovery is \"one of the most beautiful\" mosaics from the Classical era."
-    },
-    {
-      "title": "Greenland's PM says plan made in case he was seized by US",
-      "url": "https://www.bbc.co.uk/news/articles/c6reed4zxn88o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-21T16:47:35.000Z",
-      "category": "World",
-      "source": "BBC News",
-      "summary": "Jens-Frederik Nielsen says a plan was put in place after the US capture of Venezuela's leader raised fears of a similar operation."
     },
     {
       "title": "China vows measures against US laws to restrict AI chip exports",
@@ -83,68 +123,12 @@
       "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China."
     },
     {
-      "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
-      "url": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-21T00:43:14.000Z",
-      "category": "Business",
-      "source": "BBC News",
-      "summary": "From keeping labels intact to avoiding online scammers, experts share their tips."
-    },
-    {
-      "title": "We're optimistic about the new Spanish government",
-      "url": "https://www.bbc.co.uk/news/articles/c607441zejvjo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-21T00:27:51.000Z",
-      "category": "Business",
-      "source": "BBC News",
-      "summary": "Some think the new administration will be good for the economy, but others say it is too right wing."
-    },
-    {
-      "title": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
-      "url": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-21T00:12:22.000Z",
-      "category": "World",
-      "source": "BBC News",
-      "summary": "As drones ferry heroin across the border from Pakistan, families in India's Punjab are losing their children to drug overdose."
-    },
-    {
-      "title": "'Dunesday' helps smash US box office record with $465m weekend",
-      "url": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-20T20:05:13.000Z",
-      "category": "Business",
-      "source": "BBC News",
-      "summary": "Avengers: Doomsday and Dune: Part Three joins forces to drive a massive weekend in the US and Canada cinema ticket sales, despite the Disney movie's poor reviews."
-    },
-    {
       "title": "I asked an AI bot to make my phone calls. Here's what happened",
       "url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-20T00:40:33.000Z",
       "category": "Technology",
       "source": "BBC News",
       "summary": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning."
-    },
-    {
-      "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
-      "url": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-19T23:05:29.000Z",
-      "category": "Technology",
-      "source": "BBC News",
-      "summary": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures."
-    },
-    {
-      "title": "007 will return - James Bond game sequel revealed to be in the works",
-      "url": "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-18T18:08:57.000Z",
-      "category": "Technology",
-      "source": "BBC News",
-      "summary": "The studio's boss Hakan Abrak said the game will be a continuation of First Light in \"many ways\"."
-    },
-    {
-      "title": "We have never seen this many cyber-attacks. This is why they're happening",
-      "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-18T16:25:48.000Z",
-      "category": "Technology",
-      "source": "BBC News",
-      "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike."
     }
   ]
 }
