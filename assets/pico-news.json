@@ -1,14 +1,78 @@
 {
-  "generatedAt": "2026-12-23T06:14:35.608Z",
+  "generatedAt": "2026-12-23T14:00:35.404Z",
   "sourceMethod": "Scheduled source-linked RSS headline feed. No full article retrieval. Verify the linked article for details.",
   "items": [
     {
-      "title": "Russian air strikes kill at least seven in Ukraine on eve of Christmas ceasefire",
+      "title": "Russian strikes kill at least 14 in Ukraine on eve of Christmas ceasefire",
       "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-23T03:54:52.000Z",
+      "publishedAt": "2026-12-23T13:37:26.000Z",
       "category": "World",
       "source": "BBC News",
-      "summary": "In the hours before the first of three 48-hour ceasefires was due to begin, the two sides also stepped up attacks on bridges."
+      "summary": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands."
+    },
+    {
+      "title": "Anthropic AI agents could lie, cheat and bypass safety controls, says independent report",
+      "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-23T12:36:17.000Z",
+      "category": "Business",
+      "source": "BBC News",
+      "summary": "Co-founder Sam McCandlish said on X that it was building stronger controls to stop rogue internal agents."
+    },
+    {
+      "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
+      "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-23T11:09:01.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "Kenya has had a total of nine cases and two deaths, all linked to the first infection."
+    },
+    {
+      "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+      "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-23T10:59:03.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\"."
+    },
+    {
+      "title": "Trump confirms deal to sell historic property near White House to his library foundation",
+      "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-23T10:54:54.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "Critics say the $25m price tag is a fraction of the site's value, but the Trump administration says it followed the law."
+    },
+    {
+      "title": "Pet owners given more information on vet costs as reforms kick in",
+      "url": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-23T10:39:00.000Z",
+      "category": "Business",
+      "source": "BBC News",
+      "summary": "Large UK vets must now publish price lists for common treatments and clearer breakdowns of pet care plans"
+    },
+    {
+      "title": "Dozens killed in second deadly mudslide in Peru in a week",
+      "url": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-23T10:18:51.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "The mudslides come during increased rain and flooding linked to this year's strongest-ever El Niño phenomenon."
+    },
+    {
+      "title": "Why new US chip controls will be all but impossible to enforce",
+      "url": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-23T09:57:01.000Z",
+      "category": "Business",
+      "source": "BBC News",
+      "summary": "Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China."
+    },
+    {
+      "title": "Serbia's student movement finally agrees choice for PM two months after ousting Vučić",
+      "url": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-23T08:03:46.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "As former governor of the National Bank of Serbia, Dejan Šoškić is one of very few from the Student List with experience of running a major state institution."
     },
     {
       "title": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
@@ -19,14 +83,6 @@
       "summary": "The milestone comes after a record-breaking weekend for Dune: Part Three and Avengers: Doomsday."
     },
     {
-      "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-      "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-23T02:16:02.000Z",
-      "category": "World",
-      "source": "BBC News",
-      "summary": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\"."
-    },
-    {
       "title": "India-Bangladesh tensions simmer as Hasina signals bid to return",
       "url": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-23T01:18:57.000Z",
@@ -35,44 +91,12 @@
       "summary": "The ex-prime minister, who went into exile after a brutal crackdown on anti-government protests, has promised to return in days."
     },
     {
-      "title": "Trump confirms deal to sell historic property near White House to his library foundation",
-      "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-23T01:08:35.000Z",
-      "category": "World",
-      "source": "BBC News",
-      "summary": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law."
-    },
-    {
-      "title": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
-      "url": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-23T00:36:26.000Z",
-      "category": "World",
-      "source": "BBC News",
-      "summary": "The emergence of one of Brazil's uncontacted tribes has raised questions over national policy"
-    },
-    {
       "title": "Why TV prices are beating inflation",
       "url": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-23T00:01:37.000Z",
-      "category": "Technology",
+      "category": "Business",
       "source": "BBC News",
       "summary": "When most things are getting more expensive, televisions have become better value. Why is that?"
-    },
-    {
-      "title": "Inside Trump's $25m deal to buy American Red Cross building",
-      "url": "https://www.bbc.co.uk/news/videos/cmd66qw0wdjdo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-22T23:17:10.000Z",
-      "category": "World",
-      "source": "BBC News",
-      "summary": "The Trump administration has agreed to sell the historic American Red Cross headquarters in Washington to the Trump presidential library foundation. BBC's Daniel Bush explains what this means and the pushback Trump is receiving."
-    },
-    {
-      "title": "SpaceX makes historic double catch of Starship rocket",
-      "url": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-22T20:13:34.000Z",
-      "category": "World",
-      "source": "BBC News",
-      "summary": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered."
     },
     {
       "title": "Major Xbox outage resolved after gamers were unable to log in and play games",
@@ -99,28 +123,12 @@
       "summary": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws."
     },
     {
-      "title": "Roblox sued for 'empty promises' over child safety",
+      "title": "FTC sues Roblox and its CEO for 'empty promises' over child safety claims",
       "url": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-22T11:56:42.000Z",
-      "category": "Business",
+      "category": "Technology",
       "source": "BBC News",
       "summary": "The US federal agency is accusing the gaming platform of prioritising revenue over child safety."
-    },
-    {
-      "title": "UK government borrows less than expected in November",
-      "url": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-22T10:32:49.000Z",
-      "category": "Business",
-      "source": "BBC News",
-      "summary": "Official data show the government borrowed £8.7bn last month, while economic growth has been revised down."
-    },
-    {
-      "title": "'I even got into his van': How I spotted the signs of a scam before handing over any cash",
-      "url": "https://www.bbc.co.uk/news/articles/c8n500k4694wo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-22T07:28:17.000Z",
-      "category": "Business",
-      "source": "BBC News",
-      "summary": "BBC Radio 4's Scam Secrets listener Em Chikan tells how she put advice she heard on the podcast into action."
     },
     {
       "title": "US passes bill to ban prediction market bets on death and war",
@@ -129,14 +137,6 @@
       "category": "Technology",
       "source": "BBC News",
       "summary": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets."
-    },
-    {
-      "title": "'They could end up being your boss': The risks and rewards of workplace romances",
-      "url": "https://www.bbc.co.uk/news/articles/cqlymmdy7djko?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-22T00:01:13.000Z",
-      "category": "Business",
-      "source": "BBC News",
-      "summary": "Many relationships start at work, despite there being a host of emotional and professional risks."
     },
     {
       "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
