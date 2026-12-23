@@ -1,62 +1,70 @@
 {
-  "generatedAt": "2026-12-23T14:00:35.404Z",
+  "generatedAt": "2026-12-23T23:13:00.382Z",
   "sourceMethod": "Scheduled source-linked RSS headline feed. No full article retrieval. Verify the linked article for details.",
   "items": [
     {
-      "title": "Russian strikes kill at least 14 in Ukraine on eve of Christmas ceasefire",
+      "title": "Severe weather sweeps across US on busiest travel day before Christmas",
+      "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-23T22:16:20.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south."
+    },
+    {
+      "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+      "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-23T21:48:33.000Z",
+      "category": "Technology",
+      "source": "BBC News",
+      "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity."
+    },
+    {
+      "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
       "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-23T13:37:26.000Z",
+      "publishedAt": "2026-12-23T18:43:15.000Z",
       "category": "World",
       "source": "BBC News",
       "summary": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands."
     },
     {
-      "title": "Anthropic AI agents could lie, cheat and bypass safety controls, says independent report",
-      "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-23T12:36:17.000Z",
-      "category": "Business",
-      "source": "BBC News",
-      "summary": "Co-founder Sam McCandlish said on X that it was building stronger controls to stop rogue internal agents."
-    },
-    {
-      "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
-      "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-23T11:09:01.000Z",
+      "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
+      "url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-23T16:56:28.000Z",
       "category": "World",
       "source": "BBC News",
-      "summary": "Kenya has had a total of nine cases and two deaths, all linked to the first infection."
+      "summary": "Protesters in Beirut block roads, disrupting access to the city's airport, as demonstrations against the disarmament of Hezbollah intensify."
     },
     {
-      "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-      "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-23T10:59:03.000Z",
+      "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
+      "url": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-23T16:54:36.000Z",
       "category": "World",
       "source": "BBC News",
-      "summary": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\"."
+      "summary": "Officials said the object was likely an unmanned aircraft or missile, but refused to say on whether it had been fired from Russia."
     },
     {
-      "title": "Trump confirms deal to sell historic property near White House to his library foundation",
-      "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-23T10:54:54.000Z",
+      "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
+      "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-23T16:02:19.000Z",
       "category": "World",
       "source": "BBC News",
-      "summary": "Critics say the $25m price tag is a fraction of the site's value, but the Trump administration says it followed the law."
+      "summary": "Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director."
     },
     {
       "title": "Pet owners given more information on vet costs as reforms kick in",
       "url": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-23T10:39:00.000Z",
+      "publishedAt": "2026-12-23T15:14:00.000Z",
       "category": "Business",
       "source": "BBC News",
       "summary": "Large UK vets must now publish price lists for common treatments and clearer breakdowns of pet care plans"
     },
     {
-      "title": "Dozens killed in second deadly mudslide in Peru in a week",
-      "url": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-23T10:18:51.000Z",
+      "title": "Anthropic's internal AI agents could cheat safety controls, report says",
+      "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-23T12:36:17.000Z",
       "category": "World",
       "source": "BBC News",
-      "summary": "The mudslides come during increased rain and flooding linked to this year's strongest-ever El Niño phenomenon."
+      "summary": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks."
     },
     {
       "title": "Why new US chip controls will be all but impossible to enforce",
@@ -81,14 +89,6 @@
       "category": "Business",
       "source": "BBC News",
       "summary": "The milestone comes after a record-breaking weekend for Dune: Part Three and Avengers: Doomsday."
-    },
-    {
-      "title": "India-Bangladesh tensions simmer as Hasina signals bid to return",
-      "url": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-23T01:18:57.000Z",
-      "category": "World",
-      "source": "BBC News",
-      "summary": "The ex-prime minister, who went into exile after a brutal crackdown on anti-government protests, has promised to return in days."
     },
     {
       "title": "Why TV prices are beating inflation",
@@ -137,14 +137,6 @@
       "category": "Technology",
       "source": "BBC News",
       "summary": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets."
-    },
-    {
-      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-      "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-21T22:46:57.000Z",
-      "category": "Technology",
-      "source": "BBC News",
-      "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals."
     }
   ]
 }
