@@ -1,22 +1,70 @@
 {
-  "generatedAt": "2026-12-22T23:18:00.710Z",
+  "generatedAt": "2026-12-23T06:14:35.608Z",
   "sourceMethod": "Scheduled source-linked RSS headline feed. No full article retrieval. Verify the linked article for details.",
   "items": [
     {
-      "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
-      "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-22T21:32:03.000Z",
+      "title": "Russian air strikes kill at least seven in Ukraine on eve of Christmas ceasefire",
+      "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-23T03:54:52.000Z",
       "category": "World",
       "source": "BBC News",
-      "summary": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile."
+      "summary": "In the hours before the first of three 48-hour ceasefires was due to begin, the two sides also stepped up attacks on bridges."
     },
     {
-      "title": "Trump confirms deal to sell historic building near White House to his library foundation",
+      "title": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
+      "url": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-23T03:03:02.000Z",
+      "category": "Business",
+      "source": "BBC News",
+      "summary": "The milestone comes after a record-breaking weekend for Dune: Part Three and Avengers: Doomsday."
+    },
+    {
+      "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+      "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-23T02:16:02.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\"."
+    },
+    {
+      "title": "India-Bangladesh tensions simmer as Hasina signals bid to return",
+      "url": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-23T01:18:57.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "The ex-prime minister, who went into exile after a brutal crackdown on anti-government protests, has promised to return in days."
+    },
+    {
+      "title": "Trump confirms deal to sell historic property near White House to his library foundation",
       "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-22T21:08:21.000Z",
+      "publishedAt": "2026-12-23T01:08:35.000Z",
       "category": "World",
       "source": "BBC News",
       "summary": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law."
+    },
+    {
+      "title": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
+      "url": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-23T00:36:26.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "The emergence of one of Brazil's uncontacted tribes has raised questions over national policy"
+    },
+    {
+      "title": "Why TV prices are beating inflation",
+      "url": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-23T00:01:37.000Z",
+      "category": "Technology",
+      "source": "BBC News",
+      "summary": "When most things are getting more expensive, televisions have become better value. Why is that?"
+    },
+    {
+      "title": "Inside Trump's $25m deal to buy American Red Cross building",
+      "url": "https://www.bbc.co.uk/news/videos/cmd66qw0wdjdo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-22T23:17:10.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "The Trump administration has agreed to sell the historic American Red Cross headquarters in Washington to the Trump presidential library foundation. BBC's Daniel Bush explains what this means and the pushback Trump is receiving."
     },
     {
       "title": "SpaceX makes historic double catch of Starship rocket",
@@ -25,22 +73,6 @@
       "category": "World",
       "source": "BBC News",
       "summary": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered."
-    },
-    {
-      "title": "What we know about Ukraine's new ballistic missile",
-      "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-22T20:04:03.000Z",
-      "category": "World",
-      "source": "BBC News",
-      "summary": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time."
-    },
-    {
-      "title": "Six members of Maradona's medical team guilty of contributing to his death",
-      "url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-22T17:58:06.000Z",
-      "category": "World",
-      "source": "BBC News",
-      "summary": "Maradona died while recovering at home from brain surgery to remove a blood clot."
     },
     {
       "title": "Major Xbox outage resolved after gamers were unable to log in and play games",
@@ -62,17 +94,9 @@
       "title": "China and EU criticise US move to restrict AI chip exports",
       "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-22T14:38:28.000Z",
-      "category": "World",
+      "category": "Business",
       "source": "BBC News",
       "summary": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws."
-    },
-    {
-      "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
-      "url": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-22T12:57:35.000Z",
-      "category": "World",
-      "source": "BBC News",
-      "summary": "Serbian authorities have not ruled out sabotage, and the Kremlin says accusations of Russian involvement are \"baseless\"."
     },
     {
       "title": "Roblox sued for 'empty promises' over child safety",
@@ -89,14 +113,6 @@
       "category": "Business",
       "source": "BBC News",
       "summary": "Official data show the government borrowed £8.7bn last month, while economic growth has been revised down."
-    },
-    {
-      "title": "HMRC denies 'covering up' hack stealing 8.5 million people's data",
-      "url": "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-22T10:12:07.000Z",
-      "category": "Business",
-      "source": "BBC News",
-      "summary": "Reform UK MP Robert Jenrick has demanded HMRC publicly explain “why they chose to hide it from the public”."
     },
     {
       "title": "'I even got into his van': How I spotted the signs of a scam before handing over any cash",
@@ -129,22 +145,6 @@
       "category": "Technology",
       "source": "BBC News",
       "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals."
-    },
-    {
-      "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
-      "url": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-21T20:46:23.000Z",
-      "category": "Technology",
-      "source": "BBC News",
-      "summary": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than they fix."
-    },
-    {
-      "title": "China vows measures against US laws to restrict AI chip exports",
-      "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-21T15:54:41.000Z",
-      "category": "Technology",
-      "source": "BBC News",
-      "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China."
     }
   ]
 }
