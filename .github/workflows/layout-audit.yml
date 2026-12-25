@@ -57,3 +57,6 @@ jobs:
           path: layout-screenshots/
           if-no-files-found: ignore
           retention-days: 7
+      - name: Run site content and metadata audit
+        if: always()
+        run: node tests/site-audit.mjs
