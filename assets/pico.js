@@ -49,7 +49,7 @@ const voiceCapable="speechSynthesis" in window;
 let audio=null,musicHandle=0,musicStep=0,animationHandle=0,nudgeHandle=0;
 const spriteButton=$("pico-sprite-button"),sprite=$("pico-sprite"),panel=$("pico-panel"),chat=$("pico-chat"),input=$("pico-input"),nudge=$("pico-nudge");
 const about={
- story:"Suraj's journey connects business education, banking, real estate, digital marketing, client work and building AI tools. I like that he doesn't fit neatly inside one label.",
+ story:"Suraj Singh is his founder name, and he also uses Suraj Kumar professionally, so you will see both names across his profiles. His journey connects business education, banking, real estate, digital marketing, client work and building AI tools. I like that he doesn't fit neatly inside one label.",
  school:"Suraj studied PGDM / MBA at ISB&M Pune from 2022 to 2024, with Marketing and HR specialisations. He was part of the Digital Marketing Cell and college events too.",
  work:"His work includes SEO, local search, paid ads, analytics, client reporting and strategy. He cares more about meaningful enquiries than vanity numbers.",
  lazy:"Lazy Plex is his independent venture. It began with digital services and evolved toward strategic consulting and practical systems.",

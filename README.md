@@ -1,8 +1,8 @@
-# Hey Suraj — Suraj Kumar's Personal Headquarters
+# Hey Suraj — Suraj Singh's Personal Headquarters
 
 **Website:** https://heysuraj.com/  
 **Hosting:** GitHub Pages (main branch, repository root)  
-**Author:** Suraj Kumar  
+**Author:** Suraj Singh (professionally known as Suraj Kumar)  
 **Source:** https://github.com/surajsingh5803/heysuraj-website
 
 I turn ambitious ideas into real-world experiences — blending AI, digital strategy and entrepreneurship to build what's next.
@@ -33,6 +33,8 @@ Each published article must use a distinct canonical URL and be meaningfully use
 
 - [LinkedIn](https://www.linkedin.com/in/surajkumarmarketing/) — professional collaborations.
 - [Instagram](https://www.instagram.com/the.surajsingh/) — personal identity and informal content.
+
+**Naming:** Suraj Singh is the founder name; Suraj Kumar is the professional name used on LinkedIn and in professional bylines. Both refer to the same person, so the site keeps both and explains the distinction on the homepage and About page rather than erasing either.
 - [WhatsApp](https://wa.me/917257919567) — direct contact, through user-provided number.
 - [GitHub](https://github.com/surajsingh5803) — project source and development trail.
 
@@ -110,4 +112,4 @@ After new pages appear live, open `https://heysuraj.com/sitemap.xml` and inspect
 
 The repository is public. Do not store API keys, passwords, customer information, confidential reports or unapproved client screenshots. Obtain permission before publishing client-specific results.
 
-© 2026 Suraj Kumar · Build / Think / Prove
+© 2026 Suraj Singh (professionally Suraj Kumar) · Build / Think / Prove
