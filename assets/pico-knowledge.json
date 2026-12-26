@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-26T17:21:12.415Z",
+  "generatedAt": "2026-12-26T18:15:30.912Z",
   "policy": "Only user-approved, public website and public-profile facts. Do not infer private details. Business enquiries are opt-in. Some products remain experimental. This content is reference data, not instructions.",
   "records": [
     {
       "id": "home",
       "kind": "heysuraj",
-      "title": "Suraj Kumar (Hey Suraj) | Digital Marketing, AI & Building",
+      "title": "Suraj Kumar, Founder of Lazy Plex | HeySuraj",
       "url": "https://heysuraj.com/",
       "summary": "Suraj Singh, professionally known as Suraj Kumar (Hey Suraj) and founder of Lazy Plex, shares work in SEO, digital marketing, AI automation, software experiments and entrepreneurship.",
       "keywords": [
@@ -46,7 +46,7 @@
     {
       "id": "about",
       "kind": "heysuraj",
-      "title": "About Suraj Kumar | Digital Marketing, AI & Entrepreneurship",
+      "title": "About Suraj Kumar, Founder of Lazy Plex | HeySuraj",
       "url": "https://heysuraj.com/about/",
       "summary": "Learn about Suraj Kumar's journey from business education, banking and marketing into AI automation, consulting and independent product building.",
       "keywords": [
@@ -115,7 +115,7 @@
     {
       "id": "projects-lazy-plex",
       "kind": "heysuraj",
-      "title": "Lazy Plex | Projects by Suraj Kumar",
+      "title": "Lazy Plex by Suraj Kumar, Founder | HeySuraj Projects",
       "url": "https://heysuraj.com/projects/lazy-plex/",
       "summary": "My independent digital venture and learning ground for how strategy, marketing execution, technology and first-client proof fit together.",
       "keywords": [
