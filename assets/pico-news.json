@@ -1,30 +1,78 @@
 {
-  "generatedAt": "2026-12-26T13:26:09.684Z",
+  "generatedAt": "2026-12-26T22:01:45.073Z",
   "sourceMethod": "Scheduled source-linked RSS headline feed. No full article retrieval. Verify the linked article for details.",
   "items": [
     {
-      "title": "Russia resumes strikes across Ukraine after ceasefire ends",
+      "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-26T21:38:10.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month."
+    },
+    {
+      "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+      "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-26T20:45:16.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "The incident comes a day after at least 19 people died in similar incidents in southern Nigeria."
+    },
+    {
+      "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+      "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-26T19:03:59.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there."
+    },
+    {
+      "title": "Hezbollah protests hit airport again after Christmas pause in Beirut",
+      "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-26T18:27:47.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "Travellers once again have to drag their cases as roads are blocked in the worst showdown between Hezbollah and the government in years."
+    },
+    {
+      "title": "Boxing Day sales footfall down 11% year on year",
+      "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-26T18:08:04.000Z",
+      "category": "Business",
+      "source": "BBC News",
+      "summary": "Figures from MRI Software show footfall across all UK retail destinations was 11% below last year's level."
+    },
+    {
+      "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+      "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-26T16:48:08.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched."
+    },
+    {
+      "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+      "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-26T16:14:23.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return."
+    },
+    {
+      "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
       "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-26T13:05:14.000Z",
       "category": "World",
       "source": "BBC News",
-      "summary": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odessa."
+      "summary": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa."
     },
     {
-      "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-      "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-26T08:34:20.000Z",
-      "category": "World",
+      "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
+      "url": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-26T09:50:53.000Z",
+      "category": "Business",
       "source": "BBC News",
-      "summary": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations."
-    },
-    {
-      "title": "Japan's defence minister admits failures over soldier's death",
-      "url": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-26T05:10:00.000Z",
-      "category": "World",
-      "source": "BBC News",
-      "summary": "The case of a young soldier allegedly beaten to death during a training session has shocked Japan."
+      "summary": "From keeping labels intact to avoiding online scammers, experts share their tips."
     },
     {
       "title": "German voice actors who fear being dubbed out of existence by AI",
@@ -35,44 +83,12 @@
       "summary": "Hundreds of dubbing actors have for months objected to a contract that they fear could eventually see them replaced by AI."
     },
     {
-      "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
-      "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-25T21:15:05.000Z",
-      "category": "World",
-      "source": "BBC News",
-      "summary": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far."
-    },
-    {
-      "title": "Bruce Willis' wife calls for US dementia registry",
-      "url": "https://www.bbc.co.uk/news/articles/cm4ggpd407ljo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-25T21:01:04.000Z",
-      "category": "World",
-      "source": "BBC News",
-      "summary": "Emma Heming Willis says it would increase research into the condition that has taken her husband's ability to say his famous movie line."
-    },
-    {
-      "title": "Harry Potter fans and critics give their verdicts on new TV show",
-      "url": "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-25T17:42:42.000Z",
-      "category": "World",
-      "source": "BBC News",
-      "summary": "After years of waiting, the first two episodes of the new Harry Potter TV show are finally here."
-    },
-    {
       "title": "China warns of global economic chaos over US chip law",
       "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-25T14:01:20.000Z",
       "category": "Business",
       "source": "BBC News",
       "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\"."
-    },
-    {
-      "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
-      "url": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-25T00:22:28.000Z",
-      "category": "World",
-      "source": "BBC News",
-      "summary": "Sheikh Hasina insists she will return, in spite of being sentenced to death after she was found guilty of crimes against humanity."
     },
     {
       "title": "Demand for cash jumps in Canada after cyber-attack warning",
@@ -99,14 +115,6 @@
       "summary": "Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100."
     },
     {
-      "title": "US and China agree to extend trade truce by six months",
-      "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-24T14:25:11.000Z",
-      "category": "Business",
-      "source": "BBC News",
-      "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing."
-    },
-    {
       "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
       "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-24T12:52:12.000Z",
@@ -121,14 +129,6 @@
       "category": "Business",
       "source": "BBC News",
       "summary": "The ruling ends the SK Group chairman's nine-year legal battle with his ex-wife."
-    },
-    {
-      "title": "Pet owners given more information on vet costs as reforms kick in",
-      "url": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-23T15:14:00.000Z",
-      "category": "Business",
-      "source": "BBC News",
-      "summary": "Large UK vets must now publish price lists for common treatments and clearer breakdowns of pet care plans"
     },
     {
       "title": "Anthropic's internal AI agents could cheat safety controls, report says",
