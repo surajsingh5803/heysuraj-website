@@ -1,22 +1,38 @@
 {
-  "generatedAt": "2026-12-26T22:01:45.073Z",
+  "generatedAt": "2026-12-27T05:58:39.728Z",
   "sourceMethod": "Scheduled source-linked RSS headline feed. No full article retrieval. Verify the linked article for details.",
   "items": [
     {
-      "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+      "title": "People killed in crush at Cameroon stadium before Tiakola concert",
+      "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-27T05:20:03.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "A number of people died during a crowd surge before a stadium concert in Yaoundé, officials say."
+    },
+    {
+      "title": "Hezbollah's top military commander killed in Israeli air strike",
       "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-26T21:38:10.000Z",
+      "publishedAt": "2026-12-27T05:17:18.000Z",
       "category": "World",
       "source": "BBC News",
       "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month."
     },
     {
-      "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
-      "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-26T20:45:16.000Z",
+      "title": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
+      "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-27T00:40:13.000Z",
       "category": "World",
       "source": "BBC News",
-      "summary": "The incident comes a day after at least 19 people died in similar incidents in southern Nigeria."
+      "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway."
+    },
+    {
+      "title": "Beirut suspends all flights as protests block roads again after Christmas pause",
+      "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-26T23:03:13.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years."
     },
     {
       "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
@@ -25,14 +41,6 @@
       "category": "World",
       "source": "BBC News",
       "summary": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there."
-    },
-    {
-      "title": "Hezbollah protests hit airport again after Christmas pause in Beirut",
-      "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-26T18:27:47.000Z",
-      "category": "World",
-      "source": "BBC News",
-      "summary": "Travellers once again have to drag their cases as roads are blocked in the worst showdown between Hezbollah and the government in years."
     },
     {
       "title": "Boxing Day sales footfall down 11% year on year",
@@ -49,14 +57,6 @@
       "category": "World",
       "source": "BBC News",
       "summary": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched."
-    },
-    {
-      "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
-      "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-26T16:14:23.000Z",
-      "category": "World",
-      "source": "BBC News",
-      "summary": "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return."
     },
     {
       "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
