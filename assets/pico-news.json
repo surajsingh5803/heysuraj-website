@@ -1,46 +1,62 @@
 {
-  "generatedAt": "2026-12-27T05:58:39.728Z",
+  "generatedAt": "2026-12-27T13:36:45.012Z",
   "sourceMethod": "Scheduled source-linked RSS headline feed. No full article retrieval. Verify the linked article for details.",
   "items": [
     {
-      "title": "People killed in crush at Cameroon stadium before Tiakola concert",
-      "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-27T05:20:03.000Z",
-      "category": "World",
-      "source": "BBC News",
-      "summary": "A number of people died during a crowd surge before a stadium concert in Yaoundé, officials say."
-    },
-    {
-      "title": "Hezbollah's top military commander killed in Israeli air strike",
+      "title": "Funeral taking place for Hezbollah commander killed in Israeli strike",
       "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-27T05:17:18.000Z",
+      "publishedAt": "2026-12-27T12:53:59.000Z",
       "category": "World",
       "source": "BBC News",
       "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month."
     },
     {
-      "title": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
-      "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-27T00:40:13.000Z",
+      "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
+      "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-27T12:01:12.000Z",
       "category": "World",
       "source": "BBC News",
-      "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway."
+      "summary": "The deaths are the first in the Saudi capital as a consequence of fighting with the Iran-backed rebel group since October."
     },
     {
-      "title": "Beirut suspends all flights as protests block roads again after Christmas pause",
+      "title": "Rail passengers urged not to travel as 'extremely busy' services expected",
+      "url": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-27T11:17:00.000Z",
+      "category": "Business",
+      "source": "BBC News",
+      "summary": "Services are expected to be \"exceptionally busy\", rail authorities have said."
+    },
+    {
+      "title": "Beirut flights to resume after street protests stopped air travel",
       "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-26T23:03:13.000Z",
+      "publishedAt": "2026-12-27T09:18:03.000Z",
       "category": "World",
       "source": "BBC News",
       "summary": "Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years."
     },
     {
-      "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
-      "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-26T19:03:59.000Z",
+      "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
+      "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-27T09:13:58.000Z",
       "category": "World",
       "source": "BBC News",
-      "summary": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there."
+      "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway."
+    },
+    {
+      "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+      "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-27T08:33:11.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour."
+    },
+    {
+      "title": "Nine people killed in crush at Cameroon stadium before Tiakola concert",
+      "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-27T07:26:19.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on."
     },
     {
       "title": "Boxing Day sales footfall down 11% year on year",
@@ -57,14 +73,6 @@
       "category": "World",
       "source": "BBC News",
       "summary": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched."
-    },
-    {
-      "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
-      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-26T13:05:14.000Z",
-      "category": "World",
-      "source": "BBC News",
-      "summary": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa."
     },
     {
       "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
@@ -121,30 +129,6 @@
       "category": "Technology",
       "source": "BBC News",
       "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity."
-    },
-    {
-      "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
-      "url": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-24T03:20:17.000Z",
-      "category": "Business",
-      "source": "BBC News",
-      "summary": "The ruling ends the SK Group chairman's nine-year legal battle with his ex-wife."
-    },
-    {
-      "title": "Anthropic's internal AI agents could cheat safety controls, report says",
-      "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-23T12:36:17.000Z",
-      "category": "Technology",
-      "source": "BBC News",
-      "summary": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks."
-    },
-    {
-      "title": "Why new US chip controls will be all but impossible to enforce",
-      "url": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-23T09:57:01.000Z",
-      "category": "Technology",
-      "source": "BBC News",
-      "summary": "Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China."
     }
   ]
 }
