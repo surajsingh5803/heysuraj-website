@@ -1,30 +1,62 @@
 {
-  "generatedAt": "2026-12-27T22:27:32.103Z",
+  "generatedAt": "2026-12-28T06:55:47.667Z",
   "sourceMethod": "Scheduled source-linked RSS headline feed. No full article retrieval. Verify the linked article for details.",
   "items": [
     {
       "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
       "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-27T22:12:03.000Z",
-      "category": "Business",
-      "source": "BBC News",
-      "summary": "In a Truth Social post, Donald Trump said the bill - passed unanimously by Congress - will damage the US relationship with China and is \"not necessary\"."
-    },
-    {
-      "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
-      "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-27T21:55:31.000Z",
+      "publishedAt": "2026-12-28T04:52:41.000Z",
       "category": "World",
       "source": "BBC News",
-      "summary": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on, witnesses say."
+      "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature."
+    },
+    {
+      "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+      "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-28T03:37:58.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang."
     },
     {
       "title": "Serbia's student-led movement declares victory in presidential election",
       "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-27T21:08:48.000Z",
+      "publishedAt": "2026-12-28T03:10:33.000Z",
       "category": "World",
       "source": "BBC News",
       "summary": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA."
+    },
+    {
+      "title": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
+      "url": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-28T01:13:42.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "Far more concertgoers arrived at the Ngoa-Ekelle military stadium than the venue had capacity for, a government minister says."
+    },
+    {
+      "title": "You don't need a receipt - your rights to return Christmas presents",
+      "url": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-28T00:45:30.000Z",
+      "category": "Business",
+      "source": "BBC News",
+      "summary": "Consumers have various rights for returns, exchanges or refunds - but shops often go the extra mile at this time of year."
+    },
+    {
+      "title": "Indian courts have more than 50 million pending cases - can AI help?",
+      "url": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-28T00:20:31.000Z",
+      "category": "Technology",
+      "source": "BBC News",
+      "summary": "Adalat AI, Nyaay AI: Can AI help unclog India's courts and deliver quicker justice?"
+    },
+    {
+      "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+      "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-27T23:05:52.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year."
     },
     {
       "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
@@ -33,14 +65,6 @@
       "category": "Business",
       "source": "BBC News",
       "summary": "Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland."
-    },
-    {
-      "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
-      "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-27T18:18:37.000Z",
-      "category": "World",
-      "source": "BBC News",
-      "summary": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation."
     },
     {
       "title": "Funeral held for Hezbollah commander killed in Israeli strike",
@@ -54,7 +78,7 @@
       "title": "Historic Paris BHV department store closes after 170 years",
       "url": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-27T16:09:39.000Z",
-      "category": "World",
+      "category": "Business",
       "source": "BBC News",
       "summary": "The closure of the famous store, which opened in 1856, follows years of difficulties and recent failed takeover bids."
     },
@@ -65,22 +89,6 @@
       "category": "World",
       "source": "BBC News",
       "summary": "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C."
-    },
-    {
-      "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
-      "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-27T08:33:11.000Z",
-      "category": "World",
-      "source": "BBC News",
-      "summary": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour."
-    },
-    {
-      "title": "Record rush to court before no-fault evictions ended",
-      "url": "https://www.bbc.co.uk/news/articles/cqvg2y8lz9pdo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-27T08:03:38.000Z",
-      "category": "Business",
-      "source": "BBC News",
-      "summary": "No-fault evictions were abolished in May but landlords who had served notice had until 31 July to start court proceedings."
     },
     {
       "title": "Boxing Day sales footfall down 11% year on year",
@@ -121,14 +129,6 @@
       "category": "Technology",
       "source": "BBC News",
       "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections."
-    },
-    {
-      "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
-      "url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-24T15:28:06.000Z",
-      "category": "Business",
-      "source": "BBC News",
-      "summary": "Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100."
     },
     {
       "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
