@@ -1,11 +1,27 @@
 {
-  "generatedAt": "2026-12-28T06:55:47.667Z",
+  "generatedAt": "2026-12-28T22:41:28.396Z",
   "sourceMethod": "Scheduled source-linked RSS headline feed. No full article retrieval. Verify the linked article for details.",
   "items": [
     {
+      "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
+      "url": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-28T10:58:53.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile."
+    },
+    {
+      "title": "'I'm not a size 10!' - Your rights to return Christmas presents",
+      "url": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-28T09:25:52.000Z",
+      "category": "Business",
+      "source": "BBC News",
+      "summary": "Consumers have various rights for returns, exchanges or refunds - but shops often go the extra mile at this time of year."
+    },
+    {
       "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
       "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-28T04:52:41.000Z",
+      "publishedAt": "2026-12-28T08:29:23.000Z",
       "category": "World",
       "source": "BBC News",
       "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature."
@@ -33,14 +49,6 @@
       "category": "World",
       "source": "BBC News",
       "summary": "Far more concertgoers arrived at the Ngoa-Ekelle military stadium than the venue had capacity for, a government minister says."
-    },
-    {
-      "title": "You don't need a receipt - your rights to return Christmas presents",
-      "url": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-28T00:45:30.000Z",
-      "category": "Business",
-      "source": "BBC News",
-      "summary": "Consumers have various rights for returns, exchanges or refunds - but shops often go the extra mile at this time of year."
     },
     {
       "title": "Indian courts have more than 50 million pending cases - can AI help?",
@@ -83,14 +91,6 @@
       "summary": "The closure of the famous store, which opened in 1856, follows years of difficulties and recent failed takeover bids."
     },
     {
-      "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
-      "url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-27T13:34:38.000Z",
-      "category": "World",
-      "source": "BBC News",
-      "summary": "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C."
-    },
-    {
       "title": "Boxing Day sales footfall down 11% year on year",
       "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-26T18:08:04.000Z",
@@ -121,22 +121,6 @@
       "category": "Technology",
       "source": "BBC News",
       "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\"."
-    },
-    {
-      "title": "Sale of Meta smart glasses banned in Netherlands",
-      "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-24T16:40:54.000Z",
-      "category": "Technology",
-      "source": "BBC News",
-      "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections."
-    },
-    {
-      "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
-      "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-24T12:52:12.000Z",
-      "category": "Technology",
-      "source": "BBC News",
-      "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity."
     }
   ]
 }
