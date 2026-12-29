@@ -1,14 +1,62 @@
 {
-  "generatedAt": "2026-12-29T07:23:07.666Z",
+  "generatedAt": "2026-12-29T20:08:31.418Z",
   "sourceMethod": "Scheduled source-linked RSS headline feed. No full article retrieval. Verify the linked article for details.",
   "items": [
     {
-      "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
-      "url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-29T05:11:42.000Z",
+      "title": "Three dead after storms in US northeast as West Coast braces for more severe weather",
+      "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-29T18:33:55.000Z",
       "category": "World",
       "source": "BBC News",
-      "summary": "UN Humanitarian Chief raises concerns over casualties and thousands of people fleeing fighting near Ethiopia border."
+      "summary": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather."
+    },
+    {
+      "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
+      "url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-29T17:54:00.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023."
+    },
+    {
+      "title": "Discount retailer Poundstretcher on brink of administration",
+      "url": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-29T16:18:28.000Z",
+      "category": "Business",
+      "source": "BBC News",
+      "summary": "The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner."
+    },
+    {
+      "title": "One dead and five injured after California Sikh temple shooting",
+      "url": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-29T14:27:41.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "Police say Sunday's incident appears to have been isolated and there is currently nothing to indicate the Sikh community was intentionally targeted."
+    },
+    {
+      "title": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
+      "url": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-29T13:52:30.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "One survivor was recovered after the plane came down on Monday, authorities say."
+    },
+    {
+      "title": "US strike on Havana in maps and images",
+      "url": "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-29T13:34:52.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "Satellite images showed at least one building had been almost entirely destroyed."
+    },
+    {
+      "title": "Pope welcomes Chow Chow puppy Max to Vatican",
+      "url": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-29T11:19:52.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "The six-month-old puppy has been spotted travelling with Pope Leo after being given to him as a gift."
     },
     {
       "title": "VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027",
@@ -25,30 +73,6 @@
       "category": "World",
       "source": "BBC News",
       "summary": "Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding."
-    },
-    {
-      "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
-      "url": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-29T00:02:30.000Z",
-      "category": "World",
-      "source": "BBC News",
-      "summary": "Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka."
-    },
-    {
-      "title": "Putin admits Russian cruise missile entered Finnish airspace",
-      "url": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-28T20:03:17.000Z",
-      "category": "World",
-      "source": "BBC News",
-      "summary": "The Russian president claimed a technical error was responsible for the incursion after a phone call with Finnish President Alexander Stubb."
-    },
-    {
-      "title": "How a tragic crash bonded an outback cop and an Italian dog named Grinch McFly",
-      "url": "https://www.bbc.co.uk/news/articles/c81dvdnxgwelo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-28T19:00:14.000Z",
-      "category": "World",
-      "source": "BBC News",
-      "summary": "David Worcester was determined to save the injured dog after witnessing the Malamute's devotion to its dead owner."
     },
     {
       "title": "'I'm not a size 10!' - Your rights to return Christmas presents",
@@ -73,22 +97,6 @@
       "category": "Business",
       "source": "BBC News",
       "summary": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang."
-    },
-    {
-      "title": "Serbia's student-led movement declares victory in presidential election",
-      "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-28T03:10:33.000Z",
-      "category": "World",
-      "source": "BBC News",
-      "summary": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA."
-    },
-    {
-      "title": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
-      "url": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-28T01:13:42.000Z",
-      "category": "World",
-      "source": "BBC News",
-      "summary": "Far more concertgoers arrived at the Ngoa-Ekelle military stadium than the venue had capacity for, a government minister says."
     },
     {
       "title": "Indian courts have more than 50 million pending cases - can AI help?",
@@ -123,28 +131,12 @@
       "summary": "Figures from MRI Software show footfall across all UK retail destinations was 11% below last year's level."
     },
     {
-      "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
-      "url": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-26T09:50:53.000Z",
-      "category": "Business",
-      "source": "BBC News",
-      "summary": "From keeping labels intact to avoiding online scammers, experts share their tips."
-    },
-    {
       "title": "German voice actors who fear being dubbed out of existence by AI",
       "url": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-26T00:15:05.000Z",
       "category": "Technology",
       "source": "BBC News",
       "summary": "Hundreds of dubbing actors have for months objected to a contract that they fear could eventually see them replaced by AI."
-    },
-    {
-      "title": "China warns of global economic chaos over US chip law",
-      "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-25T14:01:20.000Z",
-      "category": "Technology",
-      "source": "BBC News",
-      "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\"."
     }
   ]
 }
