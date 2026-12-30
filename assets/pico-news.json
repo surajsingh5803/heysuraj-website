@@ -1,22 +1,78 @@
 {
-  "generatedAt": "2026-12-29T20:08:31.418Z",
+  "generatedAt": "2026-12-30T06:48:44.729Z",
   "sourceMethod": "Scheduled source-linked RSS headline feed. No full article retrieval. Verify the linked article for details.",
   "items": [
     {
-      "title": "Three dead after storms in US northeast as West Coast braces for more severe weather",
+      "title": "Trump suggests Iran could have supplied weaponry to Cuba after US faces criticism at UN",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-30T06:20:15.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "The US president has sought to justify Monday's strike on Cuba, which the UN chief says violated international law."
+    },
+    {
+      "title": "Adoption rights campaigner Philomena Lee dies",
+      "url": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-30T05:07:00.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change."
+    },
+    {
+      "title": "Google says cutting-edge AI code stolen in Christmas hack",
+      "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-30T03:43:45.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems."
+    },
+    {
+      "title": "Four dead after storms in US northeast as West Coast braces for severe weather",
       "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-29T18:33:55.000Z",
+      "publishedAt": "2026-12-30T02:28:36.000Z",
       "category": "World",
       "source": "BBC News",
       "summary": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather."
     },
     {
-      "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
-      "url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-29T17:54:00.000Z",
+      "title": "India's biggest corporate feuds that went public in 2026",
+      "url": "https://www.bbc.co.uk/news/articles/cqdr11k4ge82o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-30T01:40:10.000Z",
+      "category": "Business",
+      "source": "BBC News",
+      "summary": "Two of India's most respected conglomerates, the Tata and TVS groups, are navigating well-publicised boardroom disputes."
+    },
+    {
+      "title": "Cuba backlash puts distance between US and European allies",
+      "url": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-30T01:33:11.000Z",
       "category": "World",
       "source": "BBC News",
-      "summary": "The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023."
+      "summary": "The BBC's Tom Bateman explains how the emergency UN meeting seemed to put distance between US and its European allies."
+    },
+    {
+      "title": "The end of the world? Why some experts are worried - and others aren't",
+      "url": "https://www.bbc.co.uk/news/articles/cw300l7240gdo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-30T01:03:49.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "2026 saw apocalyptic predictions about the end of the world. What are the real threats?"
+    },
+    {
+      "title": "Cubans tell of anxiety and fears over what could follow US strikes",
+      "url": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-29T21:34:32.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next."
+    },
+    {
+      "title": "Tech Life",
+      "url": "https://www.bbc.co.uk/sounds/play/w3ct8jz2?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-29T20:30:00.000Z",
+      "category": "Technology",
+      "source": "BBC News",
+      "summary": "As a relentless year in tech ends, we choose some of our favourite Tech Life moments."
     },
     {
       "title": "Discount retailer Poundstretcher on brink of administration",
@@ -27,52 +83,12 @@
       "summary": "The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner."
     },
     {
-      "title": "One dead and five injured after California Sikh temple shooting",
-      "url": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-29T14:27:41.000Z",
-      "category": "World",
-      "source": "BBC News",
-      "summary": "Police say Sunday's incident appears to have been isolated and there is currently nothing to indicate the Sikh community was intentionally targeted."
-    },
-    {
-      "title": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
-      "url": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-29T13:52:30.000Z",
-      "category": "World",
-      "source": "BBC News",
-      "summary": "One survivor was recovered after the plane came down on Monday, authorities say."
-    },
-    {
-      "title": "US strike on Havana in maps and images",
-      "url": "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-29T13:34:52.000Z",
-      "category": "World",
-      "source": "BBC News",
-      "summary": "Satellite images showed at least one building had been almost entirely destroyed."
-    },
-    {
-      "title": "Pope welcomes Chow Chow puppy Max to Vatican",
-      "url": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-29T11:19:52.000Z",
-      "category": "World",
-      "source": "BBC News",
-      "summary": "The six-month-old puppy has been spotted travelling with Pope Leo after being given to him as a gift."
-    },
-    {
       "title": "VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027",
       "url": "https://www.bbc.co.uk/news/articles/cm8e00xw37lno?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-29T01:44:59.000Z",
       "category": "Technology",
       "source": "BBC News",
       "summary": "Your guide to five gadgets set to launch next year, alongside some major expected announcements, and why they might be the next big thing."
-    },
-    {
-      "title": "Democrats push war powers measure after Trump's strikes on Cuba",
-      "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-29T01:41:10.000Z",
-      "category": "World",
-      "source": "BBC News",
-      "summary": "Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding."
     },
     {
       "title": "'I'm not a size 10!' - Your rights to return Christmas presents",
@@ -113,30 +129,6 @@
       "category": "Business",
       "source": "BBC News",
       "summary": "Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland."
-    },
-    {
-      "title": "Historic Paris BHV department store closes after 170 years",
-      "url": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-27T16:09:39.000Z",
-      "category": "Business",
-      "source": "BBC News",
-      "summary": "The closure of the famous store, which opened in 1856, follows years of difficulties and recent failed takeover bids."
-    },
-    {
-      "title": "Boxing Day sales footfall down 11% year on year",
-      "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-26T18:08:04.000Z",
-      "category": "Business",
-      "source": "BBC News",
-      "summary": "Figures from MRI Software show footfall across all UK retail destinations was 11% below last year's level."
-    },
-    {
-      "title": "German voice actors who fear being dubbed out of existence by AI",
-      "url": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-26T00:15:05.000Z",
-      "category": "Technology",
-      "source": "BBC News",
-      "summary": "Hundreds of dubbing actors have for months objected to a contract that they fear could eventually see them replaced by AI."
     }
   ]
 }
