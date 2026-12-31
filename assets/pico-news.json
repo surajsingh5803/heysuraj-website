@@ -1,28 +1,100 @@
 {
-  "generatedAt": "2026-12-31T06:48:13.993Z",
+  "generatedAt": "2026-12-31T19:58:22.921Z",
   "sourceMethod": "Scheduled source-linked RSS headline feed. No full article retrieval. Verify the linked article for details.",
   "items": [
     {
-      "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
-      "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-31T06:32:41.000Z",
+      "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+      "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-31T17:53:40.000Z",
       "category": "World",
       "source": "BBC News",
-      "summary": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city."
+      "summary": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley."
+    },
+    {
+      "title": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
+      "url": "https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-31T17:09:13.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "George Anthony Richardson says images of Boobie Ike are \"substantially\" similar to his own likeness."
+    },
+    {
+      "title": "Why has the US banned Chinese cars?",
+      "url": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-31T15:16:36.000Z",
+      "category": "Business",
+      "source": "BBC News",
+      "summary": "Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?"
+    },
+    {
+      "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
+      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-31T14:55:56.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "A teenager was killed by a Russian drone in the Ukrainian city of Kharkiv on the first day of the 48-hour truce, the mayor said."
+    },
+    {
+      "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+      "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-31T12:33:17.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday."
+    },
+    {
+      "title": "From Gucci to Lululemon: How a boss's blunder can hurt a business",
+      "url": "https://www.bbc.co.uk/news/articles/cvj66889373do?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-31T12:06:55.000Z",
+      "category": "Business",
+      "source": "BBC News",
+      "summary": "Company leaders' ill-judged remarks can provoke a backlash which takes time to undo."
+    },
+    {
+      "title": "Tour bus crashes in Turkey, killing 23 and injuring 25",
+      "url": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-31T11:08:35.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "The vehicle had been travelling to Georgia for new year's celebrations before it plunged 50m down a slope."
+    },
+    {
+      "title": "Household energy bills forecast to fall in spring - but by just 1%",
+      "url": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-31T09:21:59.000Z",
+      "category": "Business",
+      "source": "BBC News",
+      "summary": "Costs will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts."
+    },
+    {
+      "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+      "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-31T08:35:33.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store."
+    },
+    {
+      "title": "Bet365 boss gets £276m payout but profits fall",
+      "url": "https://www.bbc.co.uk/news/articles/cw8rrgvepl5zo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-31T08:11:04.000Z",
+      "category": "Business",
+      "source": "BBC News",
+      "summary": "The payout for Denise Coates, who founded the firm in 2000, comes as profits drop by about 50%."
     },
     {
       "title": "Trump signs legislation to ban Chinese cars from US market",
       "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-31T05:26:06.000Z",
+      "publishedAt": "2026-12-31T07:20:23.000Z",
       "category": "World",
       "source": "BBC News",
       "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs."
     },
     {
-      "title": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
+      "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
       "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-31T01:52:39.000Z",
-      "category": "World",
+      "category": "Technology",
       "source": "BBC News",
       "summary": "The retailer shut down its website earlier this month after hackers gained access to its systems."
     },
@@ -35,36 +107,12 @@
       "summary": "Questions are being raised about Britain's energy security and the system's increasing cost."
     },
     {
-      "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
-      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-30T21:03:27.000Z",
-      "category": "World",
-      "source": "BBC News",
-      "summary": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides."
-    },
-    {
-      "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
-      "url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-30T18:49:24.000Z",
-      "category": "World",
-      "source": "BBC News",
-      "summary": "The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base."
-    },
-    {
       "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
       "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-30T18:02:06.000Z",
-      "category": "World",
+      "category": "Technology",
       "source": "BBC News",
       "summary": "The firm said it would introduce features such as daily screen-time limits to teens in some US states."
-    },
-    {
-      "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
-      "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-30T16:27:31.000Z",
-      "category": "World",
-      "source": "BBC News",
-      "summary": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\"."
     },
     {
       "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
@@ -78,17 +126,9 @@
       "title": "Google says cutting-edge AI code stolen in Christmas hack",
       "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-30T10:47:35.000Z",
-      "category": "Business",
+      "category": "Technology",
       "source": "BBC News",
       "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems."
-    },
-    {
-      "title": "The end of the world? Why some experts are worried - and others aren't",
-      "url": "https://www.bbc.co.uk/news/articles/cw300l7240gdo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-30T01:03:49.000Z",
-      "category": "Business",
-      "source": "BBC News",
-      "summary": "2026 saw apocalyptic predictions about the end of the world. What are the real threats?"
     },
     {
       "title": "VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027",
