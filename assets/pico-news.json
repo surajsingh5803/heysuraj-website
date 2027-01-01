@@ -1,62 +1,78 @@
 {
-  "generatedAt": "2027-01-01T07:13:34.769Z",
+  "generatedAt": "2027-01-01T20:01:37.456Z",
   "sourceMethod": "Scheduled source-linked RSS headline feed. No full article retrieval. Verify the linked article for details.",
   "items": [
+    {
+      "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
+      "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2027-01-01T19:10:11.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "US President Donald Trump has said there was \"nothing imminent\" planned against Iran following reports he was considering renewed strikes against the country."
+    },
+    {
+      "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+      "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2027-01-01T18:18:02.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use."
+    },
+    {
+      "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+      "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2027-01-01T17:37:50.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked."
+    },
+    {
+      "title": "Inside Havana shipyard targeted by US strikes",
+      "url": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2027-01-01T17:12:38.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike."
+    },
+    {
+      "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+      "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2027-01-01T16:22:45.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule."
+    },
+    {
+      "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
+      "url": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2027-01-01T15:21:46.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives."
+    },
+    {
+      "title": "In pictures: World rings in new year with spectacular celebrations",
+      "url": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2027-01-01T11:47:07.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "People around the world ushered in 2027 with a riot of colour - see some of the best pictures."
+    },
+    {
+      "title": "Energy bills rise for millions as price cap jumps by 26%",
+      "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2027-01-01T10:43:50.000Z",
+      "category": "Business",
+      "source": "BBC News",
+      "summary": "Gas and electricity costs rise as the weather turns colder but 20 million homes will get a £100 payment."
+    },
     {
       "title": "Trump raises US auto tariffs on Canada in trade war escalation",
       "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2027-01-01T04:10:27.000Z",
-      "category": "World",
+      "category": "Business",
       "source": "BBC News",
       "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China."
-    },
-    {
-      "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
-      "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2027-01-01T02:52:11.000Z",
-      "category": "World",
-      "source": "BBC News",
-      "summary": "Southern California is bracing for continued excessive rainfall, high winds, and potential flooding."
-    },
-    {
-      "title": "At least 60 dead after avalanche buries Kashmir village",
-      "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2027-01-01T01:43:18.000Z",
-      "category": "World",
-      "source": "BBC News",
-      "summary": "The recovery of bodies \"is proving difficult\" because of extreme weather conditions, a minister has said."
-    },
-    {
-      "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
-      "url": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2027-01-01T01:08:55.000Z",
-      "category": "World",
-      "source": "BBC News",
-      "summary": "Sutherland has previously denied the allegations, arguing he was acting in self-defence in the Hollywood incident."
-    },
-    {
-      "title": "Trump says US working to get stranded Americans out of Cuba",
-      "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-31T21:46:27.000Z",
-      "category": "World",
-      "source": "BBC News",
-      "summary": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this."
-    },
-    {
-      "title": "'The toughest year for Cubans' - BBC reports from Havana",
-      "url": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-31T21:09:02.000Z",
-      "category": "World",
-      "source": "BBC News",
-      "summary": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes."
-    },
-    {
-      "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
-      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-31T20:15:31.000Z",
-      "category": "World",
-      "source": "BBC News",
-      "summary": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day."
     },
     {
       "title": "Why has the US banned Chinese cars?",
@@ -73,14 +89,6 @@
       "category": "Business",
       "source": "BBC News",
       "summary": "Company leaders' ill-judged remarks can provoke a backlash which takes time to undo."
-    },
-    {
-      "title": "Household energy bills forecast to fall in spring - but by just 1%",
-      "url": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-31T09:21:59.000Z",
-      "category": "Business",
-      "source": "BBC News",
-      "summary": "Costs will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts."
     },
     {
       "title": "Bet365 boss gets £276m payout but profits fall",
@@ -137,14 +145,6 @@
       "category": "Technology",
       "source": "BBC News",
       "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems."
-    },
-    {
-      "title": "Tech Life",
-      "url": "https://www.bbc.co.uk/sounds/play/w3ct8jz2?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-29T20:30:00.000Z",
-      "category": "Technology",
-      "source": "BBC News",
-      "summary": "As a relentless year in tech ends, we choose some of our favourite Tech Life moments."
     }
   ]
 }
