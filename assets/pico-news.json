@@ -1,22 +1,62 @@
 {
-  "generatedAt": "2026-12-31T19:58:22.921Z",
+  "generatedAt": "2027-01-01T07:13:34.769Z",
   "sourceMethod": "Scheduled source-linked RSS headline feed. No full article retrieval. Verify the linked article for details.",
   "items": [
     {
-      "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
-      "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-31T17:53:40.000Z",
+      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+      "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2027-01-01T04:10:27.000Z",
       "category": "World",
       "source": "BBC News",
-      "summary": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley."
+      "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China."
     },
     {
-      "title": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
-      "url": "https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-31T17:09:13.000Z",
+      "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
+      "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2027-01-01T02:52:11.000Z",
       "category": "World",
       "source": "BBC News",
-      "summary": "George Anthony Richardson says images of Boobie Ike are \"substantially\" similar to his own likeness."
+      "summary": "Southern California is bracing for continued excessive rainfall, high winds, and potential flooding."
+    },
+    {
+      "title": "At least 60 dead after avalanche buries Kashmir village",
+      "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2027-01-01T01:43:18.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "The recovery of bodies \"is proving difficult\" because of extreme weather conditions, a minister has said."
+    },
+    {
+      "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
+      "url": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2027-01-01T01:08:55.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "Sutherland has previously denied the allegations, arguing he was acting in self-defence in the Hollywood incident."
+    },
+    {
+      "title": "Trump says US working to get stranded Americans out of Cuba",
+      "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-31T21:46:27.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this."
+    },
+    {
+      "title": "'The toughest year for Cubans' - BBC reports from Havana",
+      "url": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-31T21:09:02.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes."
+    },
+    {
+      "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
+      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-31T20:15:31.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day."
     },
     {
       "title": "Why has the US banned Chinese cars?",
@@ -27,22 +67,6 @@
       "summary": "Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?"
     },
     {
-      "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
-      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-31T14:55:56.000Z",
-      "category": "World",
-      "source": "BBC News",
-      "summary": "A teenager was killed by a Russian drone in the Ukrainian city of Kharkiv on the first day of the 48-hour truce, the mayor said."
-    },
-    {
-      "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
-      "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-31T12:33:17.000Z",
-      "category": "World",
-      "source": "BBC News",
-      "summary": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday."
-    },
-    {
       "title": "From Gucci to Lululemon: How a boss's blunder can hurt a business",
       "url": "https://www.bbc.co.uk/news/articles/cvj66889373do?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-31T12:06:55.000Z",
@@ -51,28 +75,12 @@
       "summary": "Company leaders' ill-judged remarks can provoke a backlash which takes time to undo."
     },
     {
-      "title": "Tour bus crashes in Turkey, killing 23 and injuring 25",
-      "url": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-31T11:08:35.000Z",
-      "category": "World",
-      "source": "BBC News",
-      "summary": "The vehicle had been travelling to Georgia for new year's celebrations before it plunged 50m down a slope."
-    },
-    {
       "title": "Household energy bills forecast to fall in spring - but by just 1%",
       "url": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-31T09:21:59.000Z",
       "category": "Business",
       "source": "BBC News",
       "summary": "Costs will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts."
-    },
-    {
-      "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
-      "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-31T08:35:33.000Z",
-      "category": "World",
-      "source": "BBC News",
-      "summary": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store."
     },
     {
       "title": "Bet365 boss gets £276m payout but profits fall",
@@ -86,7 +94,7 @@
       "title": "Trump signs legislation to ban Chinese cars from US market",
       "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-31T07:20:23.000Z",
-      "category": "World",
+      "category": "Business",
       "source": "BBC News",
       "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs."
     },
@@ -118,7 +126,7 @@
       "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
       "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-30T15:32:19.000Z",
-      "category": "Business",
+      "category": "Technology",
       "source": "BBC News",
       "summary": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\"."
     },
@@ -131,20 +139,12 @@
       "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems."
     },
     {
-      "title": "VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027",
-      "url": "https://www.bbc.co.uk/news/articles/cm8e00xw37lno?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-29T01:44:59.000Z",
+      "title": "Tech Life",
+      "url": "https://www.bbc.co.uk/sounds/play/w3ct8jz2?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-29T20:30:00.000Z",
       "category": "Technology",
       "source": "BBC News",
-      "summary": "Your guide to five gadgets set to launch next year, alongside some major expected announcements, and why they might be the next big thing."
-    },
-    {
-      "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-      "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-28T03:37:58.000Z",
-      "category": "Technology",
-      "source": "BBC News",
-      "summary": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang."
+      "summary": "As a relentless year in tech ends, we choose some of our favourite Tech Life moments."
     }
   ]
 }
