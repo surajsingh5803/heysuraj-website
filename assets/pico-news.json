@@ -1,14 +1,30 @@
 {
-  "generatedAt": "2027-01-01T20:01:37.456Z",
+  "generatedAt": "2027-01-02T06:44:38.290Z",
   "sourceMethod": "Scheduled source-linked RSS headline feed. No full article retrieval. Verify the linked article for details.",
   "items": [
     {
-      "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
-      "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2027-01-01T19:10:11.000Z",
+      "title": "What we know about US and Israel's latest strikes on Iran",
+      "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2027-01-02T06:21:36.000Z",
       "category": "World",
       "source": "BBC News",
-      "summary": "US President Donald Trump has said there was \"nothing imminent\" planned against Iran following reports he was considering renewed strikes against the country."
+      "summary": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition."
+    },
+    {
+      "title": "Analysis: Trump reignites Iran war and readies for fight with Congress",
+      "url": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2027-01-02T03:28:53.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "The president has launched major military actions in Cuba and Iran just days before Democrats take control of Congress, writes Anthony Zurcher."
+    },
+    {
+      "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+      "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2027-01-01T22:20:53.000Z",
+      "category": "World",
+      "source": "BBC News",
+      "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule."
     },
     {
       "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
@@ -35,28 +51,12 @@
       "summary": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike."
     },
     {
-      "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
-      "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2027-01-01T16:22:45.000Z",
-      "category": "World",
-      "source": "BBC News",
-      "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule."
-    },
-    {
       "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
       "url": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2027-01-01T15:21:46.000Z",
       "category": "World",
       "source": "BBC News",
       "summary": "As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives."
-    },
-    {
-      "title": "In pictures: World rings in new year with spectacular celebrations",
-      "url": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2027-01-01T11:47:07.000Z",
-      "category": "World",
-      "source": "BBC News",
-      "summary": "People around the world ushered in 2027 with a riot of colour - see some of the best pictures."
     },
     {
       "title": "Energy bills rise for millions as price cap jumps by 26%",
